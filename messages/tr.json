@@ -4,7 +4,7 @@
     "tagline": "Modern web, mobil ve SaaS uygulamaları geliştiriyorum.",
     "bio1": "Merhaba, ben Ömer — İstanbul Aydın Üniversitesi Yazılım Mühendisliği mezunuyum; tüm eğitimimi İngilizce dil ortamında tamamladım. Lisans süresince sadece ders değil, gerçek ürünler inşa ettim: web uygulamaları, mobil uygulamalar, yapay zekâ destekli araçlar, oyunlar ve IoT sistemleri — her projeyle geliştirme sürecinin tamamına dokunarak.",
     "bio2": "Deneyimim frontend geliştirme, backend servisleri, veritabanı tasarımı ve API entegrasyonunu kapsıyor. Cabitas'taki stajım boyunca doğrudan canlı sistemler üzerinde çalıştım; veritabanı mimarisine katkı sağladım, uygulama iş akışlarını yönettim ve gerçek bir mühendislik ekibinde yer aldım. Geliştirdiğim her şeye hem yapıcı hem de kalite odaklı bir bakış açısıyla yaklaşıyorum.",
-    "bio3": "Yazılımın yanı sıra dijital ve görsel çalışmalar da üretiyorum: açılış sayfaları, marka tasarımı ve kataloglar. İster bir web platformu, ister mobil uygulama, ister eksiksiz bir dijital varlık olsun — bir projeyi başından sonuna kadar tek elden yönetmeyi seviyorum, el değiştirme yok, sahiplik tam.",
+    "bio3": "Yazılımın yanı sıra işletmelerin dijital varlığını da yönetiyorum: sosyal medya yönetimi, içerik üretimi, marka tasarımı ve kataloglar. Instagram hesaplarını kendi geliştirdiğim yapay zekâ destekli otomasyonla planlayıp, tasarlayıp zamanında paylaşıyorum. İster bir web platformu, ister mobil uygulama, ister eksiksiz bir dijital varlık olsun — bir projeyi başından sonuna kadar tek elden yönetmeyi seviyorum, el değiştirme yok, sahiplik tam.",
     "availability": "Freelance çalışmaya müsait",
     "seoDescription": "Modern web uygulamaları, SaaS platformları, mobil geliştirme ve yapay zeka destekli yazılımlar konusunda uzmanlaşmış Yazılım Mühendisi."
   },
@@ -71,7 +71,7 @@
     "label": "Hizmetler",
     "heading": "Sizin için",
     "headingHighlight": "neler yapıyorum",
-    "desc": "Tasarımdan dağıtıma kadar uçtan uca geliştirme hizmetleri.",
+    "desc": "Web sitesinden mobil uygulamaya, yönetim panelinden sosyal medya yönetimine kadar uçtan uca hizmetler.",
     "ctaHeading": "Özel bir şeye mi ihtiyacınız var?",
     "ctaDesc": "Her proje benzersizdir. İhtiyacınızı konuşalım ve birlikte en iyi çözümü bulalım.",
     "ctaButton": "Görüşmeye Başlayalım",
@@ -135,6 +135,16 @@
           "Erişilebilirlik",
           "Tasarım Sistemleri"
         ]
+      },
+      {
+        "title": "Sosyal Medya Yönetimi",
+        "description": "İşletmenizin Instagram hesabını uçtan uca yönetiyorum: içerik planı, marka uyumlu gönderi, hikâye ve Reels tasarımı, zamanlanmış paylaşım. Kendi geliştirdiğim yapay zekâ destekli otomasyonla her şey düzenli ve size onaya gelerek ilerliyor.",
+        "features": [
+          "Aylık İçerik Planı",
+          "Gönderi, Hikâye & Reels",
+          "Telegram'dan Onay",
+          "Zamanlanmış Paylaşım"
+        ]
       }
     ]
   },
@@ -152,7 +162,7 @@
         "role": "Freelance Full Stack Geliştirici",
         "company": "Serbest Çalışan",
         "period": "2024 — Günümüz",
-        "description": "Web, mobil, masaüstü ve oyun projelerini uçtan uca geliştiriyorum. Konyap ve Ober Yapı için özel CMS'li iki kurumsal web sitesini geliştirip yayına aldım; RAG ve açık kaynak dil modelleriyle yerelde çalışan yapay zekâ sistemleri de geliştiriyorum. Veritabanı tasarımından yayına kadar tüm süreci kendim yürütüyorum."
+        "description": "Web, mobil, masaüstü ve oyun projelerini uçtan uca geliştiriyorum. Konyap, Ober Yapı ve Profit EMS için yayında olan web sitelerini geliştirdim; bir özel eğitim merkezinde aktif olarak kullanılan yönetim sistemini ve şirket içi filo/ihale yönetim uygulamasını hazırladım. İşletmelerin sosyal medya hesaplarını da yönetiyorum: içerik planlama, tasarım ve paylaşımı kendi geliştirdiğim yapay zekâ destekli otomasyonla yürütüyorum. Veritabanı tasarımından yayına kadar tüm süreci kendim yürütüyorum."
       },
       {
         "role": "Yazılım Mühendisi Stajyeri",

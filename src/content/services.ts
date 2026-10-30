@@ -10,5 +10,5 @@ export const servicesConfig: ServiceConfig[] = [
   { icon: "Server", highlight: false },
   { icon: "Database", highlight: false },
   { icon: "Palette", highlight: false },
-  { icon: "MessageSquare", highlight: false },
+  { icon: "Megaphone", highlight: false },
 ];

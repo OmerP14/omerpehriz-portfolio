@@ -4,7 +4,7 @@
     "tagline": "Building modern web, mobile, and SaaS applications.",
     "bio1": "Hi, I'm Ömer — a Software Engineering graduate from Istanbul Aydın University, where I earned my degree studying entirely in English. Throughout my degree I built real products: web applications, mobile apps, AI-assisted tools, games and IoT systems — getting hands-on with the full development process from day one, not just in theory.",
     "bio2": "My experience spans frontend development, backend services, database design, and API integration. During my internship at Cabitas I worked directly on production systems — contributing to database architecture, maintaining application workflows, and collaborating in a real engineering team. I bring both a builder's instinct and an engineer's eye for quality to everything I ship.",
-    "bio3": "Beyond core development, I also take on digital and visual work — landing pages, branding, and catalogs. I like owning a project end-to-end, whether it's a web platform, a mobile app, or a complete digital presence — one person, full ownership, no handoffs.",
+    "bio3": "Beyond software, I also manage businesses' digital presence: social media management, content production, branding and catalogs. I plan, design and publish Instagram content on schedule with an AI-powered automation I built myself. I like owning a project end-to-end, whether it's a web platform, a mobile app, or a complete digital presence — one person, full ownership, no handoffs.",
     "availability": "Available for freelance work",
     "seoDescription": "Software Engineer specializing in modern web applications, SaaS platforms, mobile development and AI-powered software."
   },
@@ -71,7 +71,7 @@
     "label": "Services",
     "heading": "What I",
     "headingHighlight": "build for you",
-    "desc": "End-to-end development services — from design to deployment.",
+    "desc": "End-to-end services, from websites and mobile apps to admin panels and social media management.",
     "ctaHeading": "Need something custom?",
     "ctaDesc": "Every project is unique. Let's talk about what you need and find the best solution.",
     "ctaButton": "Start a Conversation",
@@ -135,6 +135,16 @@
           "Accessibility",
           "Design Systems"
         ]
+      },
+      {
+        "title": "Social Media Management",
+        "description": "I run your business's Instagram end to end: content planning, on-brand posts, stories and Reels, and scheduled publishing. My own AI-powered automation keeps everything consistent, and every piece comes to you for approval first.",
+        "features": [
+          "Monthly Content Plan",
+          "Posts, Stories & Reels",
+          "Approval via Telegram",
+          "Scheduled Publishing"
+        ]
       }
     ]
   },
@@ -152,7 +162,7 @@
         "role": "Freelance Full Stack Developer",
         "company": "Self-Employed",
         "period": "2024 — Present",
-        "description": "Building web, mobile, desktop and game projects end to end. I built and shipped two production corporate websites with custom CMSs for Konyap and Ober Yapı, and I build local AI systems with RAG and open-source language models. I handle everything from database design to deployment."
+        "description": "Building web, mobile, desktop and game projects end to end. I built and shipped live websites for Konyap, Ober Yapı and Profit EMS, a management system in daily use at a special education center, and an internal fleet and tender management app. I also manage social media accounts for businesses, running content planning, design and publishing with an AI-powered automation I built. I handle everything from database design to deployment."
       },
       {
         "role": "Software Engineer Intern",

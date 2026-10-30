@@ -13,7 +13,7 @@ import {
   Server,
   Database,
   Palette,
-  MessageSquare,
+  Megaphone,
   Check,
 } from "lucide-react";
 
@@ -24,7 +24,7 @@ const iconMap: Record<string, React.ElementType> = {
   Server,
   Database,
   Palette,
-  MessageSquare,
+  Megaphone,
 };
 
 export async function ServicesSection() {

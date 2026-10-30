@@ -59,54 +59,55 @@
         "Next.js",
         "React",
         "TypeScript",
-        "Supabase",
-        "Tailwind CSS"
+        "PostgreSQL (Neon)",
+        "Tailwind CSS",
+        "Vitest",
+        "Vercel"
       ],
       "category": "SaaS Platform",
       "featured": true,
       "image": "/projects/special-education-saas.webp",
       "githubUrl": "https://github.com/OmerP14/special-education-management-system",
       "year": "2026",
-      "status": "In Active Development",
+      "status": "Live",
       "repoVisibility": "public",
       "tr": {
         "title": "Özel Eğitim Yönetim Sistemi",
-        "description": "Özel eğitim merkezlerinin öğrenci, veli, öğretmen, seans, ödeme, taksit, öğretmen hakedişi, günlük kasa, raporlama ve Excel aktarımı süreçlerini tek platformda yönetmesini sağlayan kapsamlı bir SaaS yönetim sistemi.",
-        "longDescription": "Özel eğitim merkezleri için öğrenci ve veli kayıtlarından öğretmen yönetimine, seans planlamasından ödeme ve taksit takibine kadar tüm operasyonel süreçleri tek bir panelde birleştiren kapsamlı bir SaaS platformu geliştiriyorum. Sistem; gün, hafta ve ay bazlı takvim yönetimi, öğretmen hakedişleri, günlük kasa takibi, finansal ve operasyonel raporlama ile Excel veri aktarım sihirbazını bir araya getiriyor. Rol bazlı paneller sayesinde yönetici, öğretmen ve ofis personeli kendi yetkilerine uygun ekranlarla çalışabiliyor. Uzun vadede multi-tenant bir SaaS yapısına dönüştürülmesi planlanıyor.",
+        "description": "Bir özel eğitim merkezinde aktif olarak kullanılan; öğrenci, öğretmen, ders planı, veli ödemeleri, öğretmen hakedişleri, raporlama ve Excel aktarımını tek platformda toplayan yönetim sistemi.",
+        "longDescription": "Bir özel eğitim merkezinin günlük işlerini yürüttüğü Excel dosyalarının yerini alan bir web uygulaması geliştirdim; sistem şu an merkezde birden fazla personel tarafından farklı cihazlardan aynı anda kullanılıyor. Öğrenci kayıtları ve cari hesapları, dört farklı ücret modeliyle öğretmen hakedişleri, haftalık tekrar eden ders planları, öğretmen ve öğrenci için çakışma kontrolü, makbuz numaralı veli ödemeleri, raporlar ve Excel aktarım sihirbazı tek panelde. Aynı anda düzenlemelerde değişiklikler kayıt ve alan bazında birleştiriliyor. Personel hesabı parasal verileri hiç görmüyor; bu ayrım arayüzde değil sunucuda uygulanıyor. Uygulama OWASP ZAP ile taranıp bulgular düzeltildi.",
         "problem": "Özel eğitim merkezleri; öğrenci, veli, öğretmen, seans, ödeme ve raporlama süreçlerini genellikle dağınık Excel dosyaları ve birbirinden bağımsız araçlarla yönetiyor, bu da hata riskini ve operasyonel yükü artırıyor.",
-        "solution": "Tüm bu süreçleri tek bir SaaS panelinde birleştiren, rol bazlı erişim, otomatik çakışma kontrolü ve finansal raporlama sunan uçtan uca bir yönetim sistemi geliştiriyorum.",
+        "solution": "Tüm bu süreçleri tek panelde birleştiren, rol ayrımını sunucuda uygulayan, çakışma kontrolü ve finansal raporlama sunan, gerçek bir merkezde kullanılan bir yönetim sistemi geliştirdim.",
         "features": [
-          "Öğrenci ve veli yönetimi",
-          "Öğretmen yönetimi",
-          "Seans planlama ve çakışma kontrolü",
-          "Gün, hafta ve ay takvimi",
-          "Öğrenci ödeme ve taksit sistemi",
-          "Öğretmen hakedişleri ve ödemeleri",
-          "Günlük kasa",
-          "Finansal ve operasyonel raporlar",
-          "Excel veri aktarım sihirbazı",
-          "Rol bazlı paneller"
+          "Öğrenci kayıtları ve cari hesaplar",
+          "Dört ücret modeliyle öğretmen hakedişleri ve avanslar",
+          "Haftalık ders planı ve çakışma kontrolü",
+          "Makbuz numaralı veli ödemeleri ve alacak takibi",
+          "Finans, ders, öğretmen ve öğrenci raporları",
+          "Önizlemeli ve geri alınabilir Excel aktarımı",
+          "Çoklu cihazda eş zamanlı düzenleme ve otomatik birleştirme",
+          "Parasal verileri görmeyen personel hesabı",
+          "Yedekleme ve geri yükleme"
         ]
       },
       "en": {
         "title": "Special Education Management System",
-        "description": "A comprehensive SaaS management platform for special education centers, covering students, guardians, teachers, sessions, payments, payroll, reporting, calendar management and Excel imports.",
-        "longDescription": "I'm building a comprehensive SaaS platform for special education centers that unifies student and guardian records, teacher management, session scheduling, and payment/installment tracking into a single panel. The system brings together daily, weekly and monthly calendar views, teacher payroll, a daily cash register, financial and operational reporting, and an Excel data import wizard. Role-based dashboards let admins, teachers and office staff work within screens tailored to their permissions. A multi-tenant SaaS architecture is planned for a future phase.",
+        "description": "A management system in production use at a special education center, bringing students, teachers, lesson scheduling, parent payments, teacher earnings, reports and Excel import into one platform.",
+        "longDescription": "I built a web application that replaces the Excel workbooks a special education center used to run its day-to-day work; it is now used at the center by several staff members at the same time from different devices. Student records and running accounts, teacher earnings with four pay models, weekly recurring lesson plans, conflict detection for teachers and students, parent payments with receipt numbers, reports and an Excel import wizard all live in one panel. Concurrent edits are merged record by record and field by field. The staff account never sees money, and that rule is enforced on the server, not just in the UI. The app was scanned with OWASP ZAP and the findings were fixed.",
         "problem": "Special education centers typically manage students, guardians, teachers, sessions, payments and reporting through scattered spreadsheets and disconnected tools, increasing error risk and operational overhead.",
-        "solution": "I'm building an end-to-end management system that unifies these processes into a single SaaS panel with role-based access, automatic scheduling conflict checks and financial reporting.",
+        "solution": "I built a management system, used by a real center, that unifies these processes into one panel with server-enforced role separation, conflict detection and financial reporting.",
         "features": [
-          "Student and guardian management",
-          "Teacher management",
-          "Session scheduling with conflict detection",
-          "Daily, weekly and monthly calendar",
-          "Student payment and installment system",
-          "Teacher payroll and payments",
-          "Daily cash register",
-          "Financial and operational reports",
-          "Excel data import wizard",
-          "Role-based dashboards"
+          "Student records and running accounts",
+          "Teacher earnings and advances with four pay models",
+          "Weekly lesson plans with conflict detection",
+          "Parent payments with receipt numbers and receivables",
+          "Finance, lesson, teacher and student reports",
+          "Excel import with preview and rollback",
+          "Concurrent multi-device editing with automatic merge",
+          "Staff account that never sees financial data",
+          "Backup and restore"
         ]
-      }
+      },
+      "liveUrl": "https://special-education-management-system.vercel.app"
     },
     {
       "slug": "konyap-website",
@@ -197,6 +198,164 @@
           "Custom content management system",
           "Supabase database and authentication",
           "Deployment and hosting on Render"
+        ]
+      }
+    },
+    {
+      "slug": "profit-ems",
+      "technologies": [
+        "Astro",
+        "Three.js",
+        "Motion",
+        "TypeScript",
+        "SEO",
+        "Vercel"
+      ],
+      "category": "Business Website",
+      "featured": true,
+      "image": "/projects/profit-ems.webp",
+      "liveUrl": "https://www.profitems.com",
+      "githubUrl": "https://github.com/OmerP14/profitems",
+      "year": "2026",
+      "status": "Live",
+      "repoVisibility": "public",
+      "tr": {
+        "title": "Profit EMS — Stüdyo Web Sitesi",
+        "description": "Konya'daki bir EMS antrenman stüdyosu için geliştirdiğim, yayında olan web sitesi: 3D anlatım, tarayıcı içinde çalışan asistan, yerel SEO ve sıkı güvenlik ayarları.",
+        "longDescription": "Profit EMS için yayında olan tanıtım sitesini uçtan uca geliştirdim. Sitenin görevi; pek bilinmeyen bir antrenman yöntemini yerel ziyaretçilere anlatmak, \"Konya EMS\" gibi aramalarda üst sıralarda çıkmak ve ziyaretçiyi WhatsApp görüşmesine dönüştürmek. \"EMS nasıl çalışır?\" bölümünde Three.js ile hareket eden bir 3D manken kıyafeti giyiyor, elektrotlar kas gruplarında beliriyor ve hareketleri adım adım gösteriyor. Sitedeki asistan sorulara tamamen tarayıcı içinde cevap veriyor, hiçbir veriyi sunucuya göndermiyor. Site Astro ile statik olarak üretiliyor; SEO başlıkları tek dosyadan yönetiliyor ve yeni bir blog yazısı tek bir Markdown dosyası ekleyerek yayına alınıyor.",
+        "problem": "Stüdyonun, yeni ve pek bilinmeyen bir antrenman yöntemini anlatan, yerel aramalarda bulunan ve ziyaretçiyi doğrudan randevuya yönlendiren bir siteye ihtiyacı vardı.",
+        "solution": "Mobilde hızlı açılan, yöntemi 3D anlatımla gösteren, yerel SEO'ya göre kurgulanmış ve işletmenin kod yazmadan blog/SEO içeriği yönetebildiği statik bir site geliştirdim.",
+        "features": [
+          "Three.js ile 3D \"EMS nasıl çalışır?\" anlatımı (WebGL yoksa SVG yedeği)",
+          "Hedef seçimine göre vücut diyagramında bölge gösterimi",
+          "Tamamen tarayıcıda çalışan, veri göndermeyen site asistanı",
+          "Canlı açık/kapalı durumu ve tek dokunuşla WhatsApp, arama, Instagram",
+          "Yerel SEO: JSON-LD, sitemap, sayfa bazlı başlık ve açıklamalar",
+          "Hash tabanlı sıkı Content Security Policy ve güvenlik başlıkları",
+          "KVKK uyumu: takip çerezi yok, fontlar kendi sunucusunda",
+          "Markdown tabanlı blog"
+        ]
+      },
+      "en": {
+        "title": "Profit EMS — Studio Website",
+        "description": "A production website for an EMS training studio in Konya, with a 3D explainer, an in-browser assistant, local SEO and a strict security setup.",
+        "longDescription": "I built the live marketing site for Profit EMS end to end. Its job is to explain an unfamiliar training method to local visitors, rank in local searches like \"Konya EMS\" and turn visitors into WhatsApp conversations. In the \"How does EMS work?\" section a rigged Three.js mannequin puts on the suit, electrode pads appear on the muscle groups and it walks through the movements step by step. The on-site assistant answers questions entirely in the browser and sends nothing to a server. The site is generated statically with Astro; SEO titles live in one file and a new blog post is a single Markdown file.",
+        "problem": "The studio needed a site that explains a new, little-known training method, shows up in local search and sends visitors straight to booking.",
+        "solution": "I built a static site that loads fast on mobile, explains the method with a 3D story, is structured for local SEO and lets the business manage blog and SEO content without code.",
+        "features": [
+          "3D \"How EMS works\" story with Three.js (SVG fallback without WebGL)",
+          "Goal picker that highlights matching areas on a body diagram",
+          "On-site assistant that runs fully in the browser and sends no data",
+          "Live opening status and one-tap WhatsApp, call and Instagram",
+          "Local SEO: JSON-LD, sitemap, per-page titles and descriptions",
+          "Strict hash-based Content Security Policy and security headers",
+          "Privacy-first: no tracking cookies, self-hosted fonts",
+          "Markdown-based blog"
+        ]
+      }
+    },
+    {
+      "slug": "social-autopilot",
+      "technologies": [
+        "Python",
+        "Claude API",
+        "Playwright",
+        "ffmpeg",
+        "Telegram Bot",
+        "Instagram API",
+        "SQLite"
+      ],
+      "category": "AI Automation / SaaS",
+      "featured": true,
+      "image": "/projects/social-autopilot.webp",
+      "githubUrl": "https://github.com/OmerP14/social-autopilot",
+      "year": "2026",
+      "status": "In Active Development",
+      "repoVisibility": "public",
+      "tr": {
+        "title": "Social Autopilot — Instagram Otopilotu",
+        "description": "Küçük işletmeler için Instagram içeriğini planlayan, tasarlayan, Telegram'dan onaya sunan ve zamanında paylaşan, çok müşterili yapay zekâ destekli içerik otomasyonu.",
+        "longDescription": "Sosyal medya yönetimi işimde kullandığım bu sistemi, birçok işletmenin Instagram hesabını aynı anda yönetebilmek için geliştirdim. Claude her hafta ya da ay; bayramları, yerel etkinlikleri, mevsimi, işletme profilini, fotoğraf arşivini ve son paylaşımları inceleyip bir içerik planı yazıyor. Plandaki her madde, işletmenin kendi fotoğrafları, renkleri, fontları ve logosuyla hazır bir gönderiye, hikâyeye, karusele ya da Reels videosuna dönüşüyor. İşletme sahibi her içeriği Telegram'da Onayla · Düzenle · Reddet · Ertele butonlarıyla görüyor; \"başlığı kısalt, gece fotoğrafını kullan\" gibi düz bir yazıyla düzenleme isteyebiliyor. Onaylanan içerikler planlanan saatte Instagram'a gidiyor.",
+        "problem": "Küçük işletmeler her hafta Instagram'da paylaşım yapmaları gerektiğini biliyor ama planlamaya, tasarlamaya ve yayınlamaya kimsenin vakti yok.",
+        "solution": "Planlamadan yayına kadar tüm döngüyü birçok işletme için aynı anda yürüten bir sistem kurdum; işletme sahibine sadece fotoğraf göndermek ve butonlara basmak kalıyor.",
+        "features": [
+          "Claude ile web araştırmalı içerik planlama",
+          "Marka renkleri ve logosuyla otomatik gönderi, hikâye ve karusel tasarımı",
+          "ffmpeg ile müzik ritmine göre kesilen, seslendirmeli Reels",
+          "Telegram üzerinden onay, düzenleme ve erteleme akışı",
+          "Instagram API ile zamanlanmış otomatik paylaşım",
+          "Paket, kota ve yapay zekâ maliyet takibi",
+          "Web sitesinden ya da Instagram'dan otomatik işletme profili oluşturma",
+          "Sandbox şablonlar ve SSRF koruması, 98 test"
+        ]
+      },
+      "en": {
+        "title": "Social Autopilot — Instagram Autopilot",
+        "description": "A multi-tenant, AI-powered content automation that plans, designs, sends for approval on Telegram and publishes Instagram content on schedule for small businesses.",
+        "longDescription": "I built this system to run Instagram accounts for many businesses at once as part of my social media management work. Every week or month, Claude looks at holidays, local events, the season, the business profile, its photo library and recent posts, and writes a content plan. Each plan item becomes a finished post, story, carousel or Reel made from the business's own photos with its colors, fonts and logo. The owner gets every item on Telegram with Approve · Edit · Reject · Reschedule buttons and can ask for changes in plain language, like \"make the title shorter, use the night photo\". Approved items go to Instagram at their scheduled time.",
+        "problem": "Small businesses know they should post on Instagram every week, but nobody has the time to plan, design and publish.",
+        "solution": "I built a system that runs the whole loop, from planning to publishing, for many businesses at once; the owner only sends photos and taps buttons.",
+        "features": [
+          "AI content planning with web research (Claude)",
+          "Automatic posts, stories and carousels in each brand's colors and logo",
+          "Reels cut on the music beat with AI voiceover (ffmpeg)",
+          "Approve, edit and reschedule flow on Telegram",
+          "Scheduled publishing through the Instagram API",
+          "Packages, quotas and per-business AI cost tracking",
+          "Automatic business profile from a website or Instagram",
+          "Sandboxed templates, SSRF protection, 98 tests"
+        ]
+      }
+    },
+    {
+      "slug": "alba-fleet-management",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL",
+        "Prisma",
+        "Auth.js",
+        "Tailwind CSS",
+        "Tesseract OCR"
+      ],
+      "category": "Internal Management System",
+      "featured": false,
+      "image": "",
+      "year": "2026",
+      "status": "In Active Development",
+      "repoVisibility": "private",
+      "tr": {
+        "title": "Filo ve İhale Yönetim Sistemi",
+        "description": "Bir şirketin araç filosunu (evrak, sigorta, muayene, bakım, konum, masraf) ve girdiği kamu ihalelerini tek yerden yönettiği, şirket içi web uygulaması.",
+        "longDescription": "Bir şirketin araçlarını ve girdiği kamu ihalelerini tek yerden yönettiği şirket içi bir web uygulaması geliştiriyorum. Her aracın profili, evrakları, sigorta/kasko, muayene, bakım, görev, konum ve masraf kayıtları tutuluyor; süresi yaklaşan belgeler için bildirim gönderiliyor. İhale modülünde teklif, verilen evraklar, rakip teklifler ve sonuç saklanıyor; geçmiş birim fiyatlar araç türüne göre karşılaştırılabiliyor. Ruhsat, poliçe ve muayene belgeleri kullanıcının bilgisayarında OCR ile okunup forma dolduruluyor, hiçbir dış servise gönderilmiyor. Kullanıcıların çoğu 50 yaş üstü olduğu için büyük yazı, yüksek kontrast ve sade bir arayüz tasarladım.",
+        "problem": "Araç evrakları, poliçe ve muayene tarihleri ile ihale dosyaları dağınık klasörlerde ve Excel'lerde tutuluyor, süreler kaçırılıyordu.",
+        "solution": "Filoyu ve ihaleleri tek panelde toplayan, belgeleri otomatik okuyan ve süresi yaklaşan işler için uyarı veren rol bazlı bir yönetim sistemi geliştiriyorum.",
+        "features": [
+          "Araç profili, evrak, sigorta, muayene ve bakım takibi",
+          "Kamu ihalesi, teklif, rakip ve birim fiyat geçmişi",
+          "Ruhsat ve poliçeleri tarayıcıda OCR ile okuma",
+          "Excel'den toplu araç ekleme",
+          "Harita üzerinde araç konumları",
+          "Süresi yaklaşan belgeler için bildirimler",
+          "Rol bazlı yetkiler ve işlem geçmişi",
+          "Büyük yazı ve yüksek kontrastlı erişilebilir arayüz"
+        ]
+      },
+      "en": {
+        "title": "Fleet & Tender Management System",
+        "description": "An internal web app where a company manages its vehicle fleet (documents, insurance, inspections, maintenance, location, expenses) and the public tenders it bids on, all in one place.",
+        "longDescription": "I'm building an internal web app where a company manages its vehicles and the public tenders it bids on. Each vehicle has its profile, documents, insurance, inspections, maintenance, tasks, location and expenses, and the system sends alerts before documents expire. The tender module keeps the bid, submitted documents, competing bids and the result, and past unit prices can be compared by vehicle type. Registration, insurance and inspection documents are read with OCR on the user's own computer and filled into forms, never sent to an outside service. Since most users are over 50, I designed a simple interface with large text and high contrast.",
+        "problem": "Vehicle documents, policy and inspection dates and tender files were kept in scattered folders and spreadsheets, and deadlines were being missed.",
+        "solution": "I'm building a role-based management system that brings the fleet and tenders into one panel, reads documents automatically and warns about upcoming deadlines.",
+        "features": [
+          "Vehicle profiles, documents, insurance, inspection and maintenance tracking",
+          "Public tenders, bids, competitors and unit price history",
+          "In-browser OCR for registration and insurance documents",
+          "Bulk vehicle import from Excel",
+          "Vehicle locations on a map",
+          "Alerts for expiring documents",
+          "Role-based permissions and audit log",
+          "Accessible UI with large text and high contrast"
         ]
       }
     },

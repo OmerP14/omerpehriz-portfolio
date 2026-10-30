@@ -18,6 +18,7 @@ export const skillGroups: SkillGroup[] = [
     icon: "Server",
     items: [
       { name: "Node.js", color: "#339933", level: 87 },
+      { name: "Python", color: "#3776AB", level: 82 },
       { name: "Express", color: "#ffffff", level: 86 },
       { name: "Supabase", color: "#3ECF8E", level: 88 },
       { name: "PostgreSQL", color: "#4169E1", level: 82 },
