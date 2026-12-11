@@ -35,3 +35,14 @@ next-env.d.ts
 
 # local CV sources (the site serves public/cv-*.pdf)
 /*.pdf
+
+# any env file with real values (only the empty template is committed)
+.env
+.env.*
+!.env.example
+
+# Impeccable working captures and sketches (design.json, surfaces stay tracked)
+/.impeccable/review/
+/.impeccable/mocks/
+/.impeccable/questions/
+/.impeccable/reference/

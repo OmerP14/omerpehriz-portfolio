@@ -1,34 +1,31 @@
-import { HeroSection } from "@/components/sections/HeroSection";
-import { AboutSection } from "@/components/sections/AboutSection";
-import { SkillsSection } from "@/components/sections/SkillsSection";
-import { ProjectsSection } from "@/components/sections/ProjectsSection";
-import { ServicesSection } from "@/components/sections/ServicesSection";
-import { ExperienceSection } from "@/components/sections/ExperienceSection";
-import { ContactSection } from "@/components/sections/ContactSection";
-import { getSoftwareProjects, getDesignProjects } from "@/content/projects";
+import { setRequestLocale } from "next-intl/server";
+import { getWork, toLocale } from "@/content/work";
+import { Hero } from "@/components/home/Hero";
+import { FeaturedWork } from "@/components/home/FeaturedWork";
+import { OtherWork } from "@/components/home/OtherWork";
+import { Packages } from "@/components/home/Packages";
+import { Process } from "@/components/home/Process";
+import { About } from "@/components/home/About";
+import { QuoteForm } from "@/components/home/QuoteForm";
+import { ScrollReveal } from "@/components/site/ScrollReveal";
 
-interface Props {
-  params: Promise<{ locale: string }>;
-}
-
-export default async function Home({ params }: Props) {
+export default async function Home({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
-  const loc = locale === "en" ? "en" : "tr";
-
-  const [softwareProjects, designProjects] = await Promise.all([
-    getSoftwareProjects(loc),
-    getDesignProjects(loc),
-  ]);
+  setRequestLocale(locale);
+  const work = getWork(toLocale(locale));
+  const featured = work.filter((w) => w.tier === "web");
+  const others = work.filter((w) => w.tier === "software");
 
   return (
     <>
-      <HeroSection />
-      <AboutSection />
-      <SkillsSection />
-      <ProjectsSection softwareProjects={softwareProjects} designProjects={designProjects} />
-      <ServicesSection />
-      <ExperienceSection />
-      <ContactSection />
+      <Hero />
+      <FeaturedWork work={featured} />
+      <OtherWork work={others} />
+      <Packages />
+      <Process />
+      <About />
+      <QuoteForm />
+      <ScrollReveal />
     </>
   );
 }

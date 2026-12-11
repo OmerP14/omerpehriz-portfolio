@@ -1,234 +1,224 @@
 {
-  "personal": {
-    "title": "Software Engineer",
-    "tagline": "Building modern web, mobile, and SaaS applications.",
-    "bio1": "Hi, I'm Ömer — a Software Engineering graduate from Istanbul Aydın University, where I earned my degree studying entirely in English. Throughout my degree I built real products: web applications, mobile apps, AI-assisted tools, games and IoT systems — getting hands-on with the full development process from day one, not just in theory.",
-    "bio2": "My experience spans frontend development, backend services, database design, and API integration. During my internship at Cabitas I worked directly on production systems — contributing to database architecture, maintaining application workflows, and collaborating in a real engineering team. I bring both a builder's instinct and an engineer's eye for quality to everything I ship.",
-    "bio3": "Beyond software, I also manage businesses' digital presence: social media management, content production, branding and catalogs. I plan, design and publish Instagram content on schedule with an AI-powered automation I built myself. I like owning a project end-to-end, whether it's a web platform, a mobile app, or a complete digital presence — one person, full ownership, no handoffs.",
-    "availability": "Available for freelance work",
-    "seoDescription": "Software Engineer specializing in modern web applications, SaaS platforms, mobile development and AI-powered software."
+  "meta": {
+    "title": "Ömer Pehriz | Websites and software, Konya",
+    "description": "Ömer Pehriz in Konya, Türkiye: corporate websites, content panels, management systems, mobile apps and AI automation for businesses. Ask for a free quote."
   },
   "nav": {
+    "work": "Work",
+    "packages": "Services",
+    "process": "Process",
     "about": "About",
-    "skills": "Skills",
-    "projects": "Projects",
-    "services": "Services",
-    "experience": "Experience",
-    "contact": "Contact",
-    "hireMe": "Hire Me"
+    "quote": "Get a quote",
+    "menu": "Menu",
+    "close": "Close",
+    "language": "Language",
+    "skip": "Skip to content",
+    "home": "Home",
+    "projects": "Projects"
+  },
+  "needs": {
+    "corporate": "Business website",
+    "cms": "Site + content panel",
+    "panel": "Admin panel, web app",
+    "mobile": "Mobile app",
+    "ai": "AI automation"
+  },
+  "status": {
+    "live": "Live",
+    "development": "In development",
+    "completed": "Completed"
   },
   "hero": {
-    "viewProjects": "View Projects",
-    "downloadCV": "Download CV",
-    "contactMe": "Contact Me"
+    "lede": "I'm Ömer Pehriz, a software engineer in Konya. I design, code and launch corporate websites, admin panels and mobile apps for businesses.",
+    "cta": "Get a free quote",
+    "seeWork": "See the work",
+    "lines": [
+      "Websites",
+      "worthy of",
+      "your business."
+    ],
+    "tagline": "Designed, built and run by one engineer.",
+    "ticker": [
+      "Corporate websites",
+      "Admin panels",
+      "Mobile apps",
+      "AI automation",
+      "SEO and speed",
+      "From Konya, Türkiye"
+    ]
   },
-  "about": {
-    "label": "About Me",
-    "heading": "Turning ideas into",
-    "headingHighlight": "digital reality",
-    "cap1Title": "Full Stack Web",
-    "cap1Desc": "React, Next.js & Node.js",
-    "cap2Title": "Mobile Apps",
-    "cap2Desc": "React Native, iOS & Android",
-    "cap3Title": "Database & APIs",
-    "cap3Desc": "PostgreSQL, Supabase, REST",
-    "cap4Title": "AI-Powered Dev",
-    "cap4Desc": "Faster builds with modern AI tools",
-    "valueShip": "Ship quality, ship fast",
-    "valueCode": "Clean code, always",
-    "valueDesign": "User-first design"
+  "work": {
+    "title": "Featured work.",
+    "intro": "Sites and systems I built for businesses in Konya that are live today. All of it is my own code; no templates.",
+    "client": "Client",
+    "stack": "Stack",
+    "details": "See details",
+    "visit": "Visit the site",
+    "phone": "{title} on a phone",
+    "screen": "{title} screenshot",
+    "related": "The same platform also runs the {name} site"
   },
-  "projects": {
-    "label": "My Work",
-    "heading": "Projects I'm",
-    "headingHighlight": "proud of",
-    "desc": "AI, web, mobile, desktop and game projects, including production websites that are live today.",
-    "tabSoftware": "Software Projects",
-    "tabDesign": "Design Work",
-    "moreProjects": "More Projects",
-    "seeMore": "See more on GitHub",
-    "liveDemo": "Live Demo",
-    "code": "Code",
-    "viewDetails": "View details",
-    "privateRepository": "Private Repository",
-    "featuredLabel": "Featured Project",
-    "aboutTitle": "About this project",
-    "problemTitle": "The Problem",
-    "solutionTitle": "The Solution",
-    "featuresTitle": "Key Features",
-    "technologiesLabel": "Technologies",
-    "yearLabel": "Year",
-    "linksLabel": "Links",
-    "screenshotsTitle": "Screenshots"
+  "software": {
+    "title": "More projects.",
+    "intro": "Mobile apps, desktop tools and AI systems. If your business needs custom software, I build that too.",
+    "details": "See it"
   },
-  "skills": {
-    "label": "Skills & Technologies",
-    "heading": "My",
-    "headingHighlight": "tech stack",
-    "desc": "Tools and technologies I use to build the projects in my portfolio."
-  },
-  "services": {
-    "label": "Services",
-    "heading": "What I",
-    "headingHighlight": "build for you",
-    "desc": "End-to-end services, from websites and mobile apps to admin panels and social media management.",
-    "ctaHeading": "Need something custom?",
-    "ctaDesc": "Every project is unique. Let's talk about what you need and find the best solution.",
-    "ctaButton": "Start a Conversation",
+  "packages": {
+    "title": "What I do.",
+    "intro": "The price is settled in a written quote once we have talked about what you need. Not sure which one fits? We decide together.",
+    "for": "Who it's for",
+    "includes": "What's included",
+    "example": "Example",
+    "cta": "Get a quote for this",
     "items": [
       {
-        "title": "Custom Websites",
-        "description": "Premium, responsive websites built with Next.js — fast, SEO-optimized, and designed to convert visitors into customers.",
-        "features": [
-          "Next.js / React",
-          "SEO & Core Web Vitals",
-          "CMS Integration",
-          "Responsive Design"
-        ]
+        "id": "intro",
+        "need": "corporate",
+        "title": "Business website",
+        "for": "New businesses, or businesses without a site.",
+        "includes": [
+          "A design made for you, not a template",
+          "Pages that open fast on phones",
+          "Basic SEO to be found on Google",
+          "WhatsApp, call and map links",
+          "Contact form"
+        ],
+        "example": "Profit EMS"
       },
       {
-        "title": "Mobile Applications",
-        "description": "Cross-platform mobile apps with React Native that feel truly native on both iOS and Android — built once, deployed everywhere.",
-        "features": [
-          "React Native + Expo",
-          "iOS & Android",
-          "Expo Workflow",
-          "Push Notifications"
-        ]
+        "id": "corporate",
+        "need": "cms",
+        "title": "Corporate site + content panel",
+        "for": "Companies that want to update their own content.",
+        "includes": [
+          "Project, product and gallery pages",
+          "Password-protected admin panel",
+          "Edit text and photos without code",
+          "Lead forms with email notifications",
+          "Structured data and sitemap"
+        ],
+        "example": "Konyap Mühendislik, Ober Yapı"
       },
       {
-        "title": "Admin Dashboards",
-        "description": "Data-rich management interfaces with real-time updates, charts, and role-based access for your internal teams.",
-        "features": [
-          "Real-time Data",
-          "Charts & Analytics",
-          "Role-based Access",
-          "Data Export"
-        ]
-      },
-      {
-        "title": "Backend / API Development",
-        "description": "Robust, scalable REST APIs and backend services built on Node.js with proper authentication, validation, and documentation.",
-        "features": [
-          "REST APIs",
-          "JWT / OAuth",
-          "Rate Limiting",
-          "API Documentation"
-        ]
-      },
-      {
-        "title": "Database Design",
-        "description": "Efficient relational database schemas, query optimization, and migrations — built for performance and long-term maintainability.",
-        "features": [
-          "PostgreSQL",
-          "Supabase",
-          "Data Modeling",
-          "Query Optimization"
-        ]
-      },
-      {
-        "title": "UI/UX Implementation",
-        "description": "Pixel-perfect Figma-to-code implementation with smooth animations, accessibility compliance, and reusable component systems.",
-        "features": [
-          "Figma to Code",
-          "Framer Motion",
-          "Accessibility",
-          "Design Systems"
-        ]
-      },
-      {
-        "title": "Social Media Management",
-        "description": "I run your business's Instagram end to end: content planning, on-brand posts, stories and Reels, and scheduled publishing. My own AI-powered automation keeps everything consistent, and every piece comes to you for approval first.",
-        "features": [
-          "Monthly Content Plan",
-          "Posts, Stories & Reels",
-          "Approval via Telegram",
-          "Scheduled Publishing"
-        ]
+        "id": "custom",
+        "need": "panel",
+        "title": "Custom software",
+        "for": "Businesses ready to move work out of spreadsheets.",
+        "includes": [
+          "Admin panels and web apps",
+          "iOS and Android mobile apps",
+          "AI automation and assistants",
+          "Roles and permissions",
+          "Reports and Excel import"
+        ],
+        "example": "Special Education Management System"
       }
     ]
   },
-  "experience": {
-    "label": "Experience",
-    "heading": "My",
-    "headingHighlight": "journey",
-    "desc": "Where I've worked and what I've learned along the way.",
-    "workTitle": "Work Experience",
-    "educationTitle": "Education",
-    "downloadCV": "Download Full Resume (PDF)",
-    "current": "Current",
-    "work": [
+  "process": {
+    "title": "How I work.",
+    "intro": "From the first call to maintenance after launch, you deal with the same person.",
+    "steps": [
       {
-        "role": "Freelance Full Stack Developer",
-        "company": "Self-Employed",
-        "period": "2024 — Present",
-        "description": "Building web, mobile, desktop and game projects end to end. I built and shipped live websites for Konyap, Ober Yapı and Profit EMS, a management system in daily use at a special education center, and an internal fleet and tender management app. I also manage social media accounts for businesses, running content planning, design and publishing with an AI-powered automation I built. I handle everything from database design to deployment."
+        "title": "Call",
+        "body": "I listen to what your business does and what you want. By phone, video, or in person in Konya."
       },
       {
-        "role": "Software Engineer Intern",
-        "company": "Cabitas, Istanbul",
-        "period": "Jul 2026",
-        "description": "Continued developing and maintaining FileMaker-based business applications and their database systems. Worked on database design, data structures and data management in FileMaker."
+        "title": "Written quote",
+        "body": "I send the scope, the deliverables and the price in writing."
       },
       {
-        "role": "Software Engineer Intern",
-        "company": "Cabitas, Istanbul",
-        "period": "Sep 2024 — Jun 2025",
-        "description": "Built new features for and maintained FileMaker-based business applications used in the company's daily operations. Worked on the database structures, data management and application logic behind these applications, and collaborated with the development team on implementation, testing and maintenance."
-      }
-    ],
-    "education": [
-      {
-        "degree": "B.Sc. in Software Engineering (English-medium)",
-        "institution": "Istanbul Aydın University",
-        "period": "Sep 2022 — Jun 2026",
-        "description": "Studied entirely in English. Built multiple practical projects throughout the degree — web applications, mobile apps, AI-assisted tools, games and IoT systems. Strong emphasis on hands-on engineering and real delivered work over pure theory."
+        "title": "Design",
+        "body": "I show you how the pages will look first. No code before you approve."
       },
       {
-        "degree": "English Preparatory Program",
-        "institution": "Istanbul Aydın University",
-        "period": "Sep 2021 — Jun 2022",
-        "description": "Completed a one-year English preparatory program ahead of the English-medium degree."
+        "title": "Build",
+        "body": "I write the code. You follow progress on a working preview link."
+      },
+      {
+        "title": "Launch",
+        "body": "I connect the site to your domain, check speed and SEO, and put it live."
+      },
+      {
+        "title": "Care",
+        "body": "After launch I'm still your contact. Updates go to the same person."
       }
     ]
   },
-  "contact": {
-    "label": "Contact",
-    "heading": "Let's",
-    "headingHighlight": "work together",
-    "desc": "Have a project in mind or want to discuss an opportunity? I'd love to hear from you.",
-    "emailLabel": "Email",
-    "locationLabel": "Location",
-    "responseTimeLabel": "Response Time",
-    "responseTimeValue": "Within 24 hours",
-    "findMeOn": "Find me on",
-    "availableTitle": "Currently Available",
-    "availableDesc": "I'm open to freelance projects and full-time roles.",
-    "form": {
-      "name": "Name",
-      "email": "Email",
-      "subject": "Subject",
-      "message": "Message",
-      "namePlaceholder": "John Doe",
-      "emailPlaceholder": "john@example.com",
-      "subjectPlaceholder": "Project inquiry / Collaboration / Question",
-      "messagePlaceholder": "Tell me about your project — what you're building, timeline, and budget if applicable...",
-      "send": "Send Message",
-      "sending": "Sending…",
-      "successMsg": "Message sent! I'll get back to you within 24 hours.",
-      "errorMsg": "Something went wrong. Please email me directly at omerpehriz4@gmail.com",
-      "nameError": "Name must be at least 2 characters",
-      "emailError": "Please enter a valid email address",
-      "subjectError": "Subject must be at least 5 characters",
-      "messageError": "Message must be at least 20 characters"
-    }
+  "about": {
+    "title": "A one-person studio.",
+    "p1": "I'm Ömer Pehriz. I graduated in Software Engineering from Istanbul Aydın University and I live in Konya. During my internship at Cabitas I worked on live systems and database architecture; today I build websites, panels and apps for businesses.",
+    "p2": "I like to run a job end to end: the person who takes the first call, designs, writes the code and answers the phone after launch is the same person.",
+    "portrait": "Ömer Pehriz",
+    "facts": {
+      "location": "Based in",
+      "locationValue": "Konya, Türkiye",
+      "education": "Education",
+      "educationValue": "Software Engineering, Istanbul Aydın University",
+      "languages": "Languages",
+      "languagesValue": "Turkish, English",
+      "stack": "Tools I use",
+      "stackValue": "Next.js, React, React Native, Supabase, PostgreSQL, Python"
+    },
+    "cv": "Résumé (PDF)"
+  },
+  "quote": {
+    "title": "Let's talk about your project.",
+    "intro": "Tell me in a few sentences what you want to build. I'll get back to you to talk scope.",
+    "name": "Your name",
+    "namePlaceholder": "Full name",
+    "business": "Your business",
+    "businessPlaceholder": "Company or business name",
+    "email": "Email",
+    "emailPlaceholder": "you@business.com",
+    "phone": "Phone",
+    "phoneOptional": "optional",
+    "phonePlaceholder": "+90 5xx xxx xx xx",
+    "needs": "What do you need?",
+    "message": "Tell me briefly",
+    "messagePlaceholder": "What does your business do, what should the site have, is there a date?",
+    "send": "Send request",
+    "sending": "Sending…",
+    "successTitle": "Your request reached me",
+    "success": "I'll reply within 24 hours.",
+    "fallbackTitle": "Opening your email app",
+    "fallback": "I've drafted your message in your email app; just press send. If it doesn't open, write to {email}.",
+    "error": "It couldn't be sent. Please write to {email} directly.",
+    "errorName": "Please enter your name.",
+    "errorEmail": "Please enter a valid email address.",
+    "errorMessage": "Please add a little more detail (at least 10 characters).",
+    "direct": "Prefer to write directly",
+    "mailSubject": "Quote request: {business}"
   },
   "footer": {
-    "tagline": "Software Engineer building modern web, mobile, and SaaS applications.",
-    "navigation": "Navigation",
-    "getInTouch": "Get in Touch",
-    "available": "Available for freelance",
+    "tagline": "Websites and software for businesses, from Konya.",
     "rights": "All rights reserved.",
-    "backToTop": "Back to top"
+    "coded": "Coded in Konya"
+  },
+  "leaf": {
+    "back": "All work",
+    "problem": "The problem",
+    "solution": "What I did",
+    "features": "What's in it",
+    "stack": "Built with",
+    "year": "Year",
+    "client": "Client",
+    "kind": "Work",
+    "status": "Status",
+    "visit": "Open the live site",
+    "source": "Source code",
+    "download": "Download",
+    "gallery": "Images",
+    "image": "{title}, image {n}",
+    "next": "Next project",
+    "ctaTitle": "Want something like this?",
+    "ctaBody": "Tell me what you want to build and I'll send the scope and price in writing.",
+    "cta": "Get a quote",
+    "related": "The same platform also runs the {name} site"
+  },
+  "notFound": {
+    "title": "This page doesn't exist",
+    "body": "The page you're looking for doesn't exist or has moved.",
+    "home": "Back to the home page"
   }
 }

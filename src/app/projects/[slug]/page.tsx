@@ -1,10 +1,6 @@
 import { redirect } from "next/navigation";
 
-interface Props {
-  params: Promise<{ slug: string }>;
-}
-
-export default async function ProjectRedirect({ params }: Props) {
+export default async function ProjectRedirect({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  redirect(`/en/projects/${slug}`);
+  redirect(`/tr/projects/${slug}`);
 }

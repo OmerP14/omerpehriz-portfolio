@@ -1,36 +1,37 @@
 import type { Metadata } from "next";
+import { SITE_URL } from "./site";
 
-const BASE_URL = "https://omerpehriz.dev";
-
-export function generatePageMetadata({
+export function pageMetadata({
   title,
   description,
+  locale,
   path = "",
   image,
 }: {
   title: string;
   description: string;
+  locale: "tr" | "en";
   path?: string;
   image?: string;
 }): Metadata {
-  const url = `${BASE_URL}${path}`;
-  const ogImage = image ?? `${BASE_URL}/og.png`;
-
+  const url = `${SITE_URL}/${locale}${path}`;
+  const ogImage = image ? `${SITE_URL}${image}` : `${SITE_URL}/og.png`;
   return {
     title,
     description,
-    alternates: { canonical: url },
+    alternates: {
+      canonical: url,
+      languages: { tr: `${SITE_URL}/tr${path}`, en: `${SITE_URL}/en${path}` },
+    },
     openGraph: {
-      title,
-      description,
+      type: "website",
+      locale: locale === "tr" ? "tr_TR" : "en_US",
       url,
-      images: [{ url: ogImage, width: 1200, height: 630, alt: title }],
-    },
-    twitter: {
-      card: "summary_large_image",
       title,
       description,
-      images: [ogImage],
+      siteName: "Ömer Pehriz",
+      images: [{ url: ogImage, alt: title }],
     },
+    twitter: { card: "summary_large_image", title, description, images: [ogImage] },
   };
 }

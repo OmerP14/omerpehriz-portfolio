@@ -1,19 +1,17 @@
 import type { MetadataRoute } from "next";
-import { getSoftwareProjects } from "@/content/projects";
+import { getWork } from "@/content/work";
+import { SITE_URL } from "@/lib/site";
 
-const BASE_URL = "https://omerpehriz.dev";
-
-export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const projects = await getSoftwareProjects("tr");
-  const projectEntries = projects.map((p) => ({
-    url: `${BASE_URL}/projects/${p.slug}`,
-    lastModified: new Date(),
-    changeFrequency: "monthly" as const,
-    priority: 0.7,
-  }));
-
-  return [
-    { url: BASE_URL, lastModified: new Date(), changeFrequency: "monthly", priority: 1 },
-    ...projectEntries,
-  ];
+export default function sitemap(): MetadataRoute.Sitemap {
+  const now = new Date();
+  const pages = ["", ...getWork("tr").map((w) => `/projects/${w.slug}`)];
+  return pages.flatMap((path) =>
+    (["tr", "en"] as const).map((locale) => ({
+      url: `${SITE_URL}/${locale}${path}`,
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: path === "" ? 1 : 0.7,
+      alternates: { languages: { tr: `${SITE_URL}/tr${path}`, en: `${SITE_URL}/en${path}` } },
+    })),
+  );
 }

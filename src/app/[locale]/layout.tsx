@@ -1,99 +1,39 @@
-import type { Metadata } from "next";
-import { Inter } from "next/font/google";
-import { NextIntlClientProvider } from "next-intl";
-import { getMessages, getTranslations } from "next-intl/server";
+import type { Metadata, Viewport } from "next";
+import { Great_Vibes, Inter, Inter_Tight } from "next/font/google";
+import { NextIntlClientProvider, hasLocale } from "next-intl";
+import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
-import { hasLocale } from "next-intl";
 import "../globals.css";
-import { Providers } from "@/components/layout/Providers";
-import { Navbar } from "@/components/layout/Navbar";
-import { Footer } from "@/components/layout/Footer";
-import { personSchema, websiteSchema } from "@/lib/structured-data";
+import { SiteHeader } from "@/components/site/SiteHeader";
+import { SiteFooter } from "@/components/site/SiteFooter";
+import { businessSchema } from "@/lib/structured-data";
+import { pageMetadata } from "@/lib/metadata";
+import { SITE_URL } from "@/lib/site";
 import { routing } from "@/i18n/routing";
 
-const inter = Inter({
-  subsets: ["latin", "latin-ext"],
-  variable: "--font-inter",
-  display: "swap",
-});
+const interTight = Inter_Tight({ subsets: ["latin", "latin-ext"], weight: ["500", "600", "700"], variable: "--font-inter-tight", display: "swap" });
+const vibes = Great_Vibes({ weight: "400", subsets: ["latin", "latin-ext"], variable: "--font-vibes", display: "swap" });
+const inter = Inter({ subsets: ["latin", "latin-ext"], variable: "--font-inter", display: "swap" });
 
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ locale: string }>;
-}): Promise<Metadata> {
+export const viewport: Viewport = { themeColor: "#0b0b0c" };
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "personal" });
-
+  const t = await getTranslations({ locale, namespace: "meta" });
+  const loc = locale === "en" ? "en" : "tr";
   return {
-    metadataBase: new URL("https://omerpehriz.dev"),
-    title: {
-      default: `Ömer Pehriz | ${t("title")}`,
-      template: `%s | Ömer Pehriz`,
-    },
-    description: t("seoDescription"),
-    keywords: [
-      "Software Engineer",
-      "Yazılım Mühendisi",
-      "React Developer",
-      "Next.js Developer",
-      "TypeScript",
-      "Node.js",
-      "React Native",
-      "SaaS Development",
-      "Ömer Pehriz",
-      "Software Engineer Turkey",
-    ],
-    authors: [{ name: "Ömer Pehriz", url: "https://omerpehriz.dev" }],
-    creator: "Ömer Pehriz",
-    openGraph: {
-      type: "website",
-      locale: locale === "tr" ? "tr_TR" : "en_US",
-      url: "https://omerpehriz.dev",
-      title: `Ömer Pehriz | ${t("title")}`,
-      description: t("seoDescription"),
-      siteName: "Ömer Pehriz",
-      images: [
-        {
-          url: "/og.png",
-          width: 1200,
-          height: 630,
-          alt: `Ömer Pehriz — ${t("title")}`,
-        },
-      ],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: `Ömer Pehriz | ${t("title")}`,
-      description: t("seoDescription"),
-      creator: "@omerpehriz",
-      images: ["/og.png"],
-    },
+    metadataBase: new URL(SITE_URL),
+    ...pageMetadata({ title: t("title"), description: t("description"), locale: loc }),
+    title: { default: t("title"), template: "%s | Ömer Pehriz" },
+    authors: [{ name: "Ömer Pehriz" }],
     icons: {
       icon: [
         { url: "/favicon-black-32.png", sizes: "32x32", media: "(prefers-color-scheme: light)" },
         { url: "/favicon-white-32.png", sizes: "32x32", media: "(prefers-color-scheme: dark)" },
       ],
-      apple: "/favicon-white-180.png",
+      apple: "/favicon-black-180.png",
     },
-    robots: {
-      index: true,
-      follow: true,
-      googleBot: {
-        index: true,
-        follow: true,
-        "max-video-preview": -1,
-        "max-image-preview": "large",
-        "max-snippet": -1,
-      },
-    },
-    alternates: {
-      canonical: "https://omerpehriz.dev",
-      languages: {
-        en: "https://omerpehriz.dev/en",
-        tr: "https://omerpehriz.dev/tr",
-      },
-    },
+    robots: { index: true, follow: true },
   };
 }
 
@@ -101,42 +41,21 @@ export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
 
-export default async function LocaleLayout({
-  children,
-  params,
-}: {
-  children: React.ReactNode;
-  params: Promise<{ locale: string }>;
-}) {
+export default async function LocaleLayout({ children, params }: { children: React.ReactNode; params: Promise<{ locale: string }> }) {
   const { locale } = await params;
-
-  if (!hasLocale(routing.locales, locale)) {
-    notFound();
-  }
-
+  if (!hasLocale(routing.locales, locale)) notFound();
+  setRequestLocale(locale);
   const messages = await getMessages();
+  const t = await getTranslations({ locale, namespace: "meta" });
 
   return (
-    <html lang={locale} suppressHydrationWarning className={inter.variable}>
-      <head>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema()) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema()) }}
-        />
-      </head>
-      <body className="antialiased min-h-screen flex flex-col">
+    <html lang={locale} className={`${interTight.variable} ${inter.variable} ${vibes.variable}`}>
+      <body className="flex min-h-screen flex-col antialiased">
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(businessSchema(t("description"))).replace(/</g, "\\u003c") }} />
         <NextIntlClientProvider messages={messages}>
-          <Providers>
-            <Navbar />
-            <div className="flex flex-col flex-1 overflow-x-hidden">
-              <main className="flex-1 w-full">{children}</main>
-              <Footer />
-            </div>
-          </Providers>
+          <SiteHeader />
+          <main id="icerik" className="flex-1">{children}</main>
+          <SiteFooter />
         </NextIntlClientProvider>
       </body>
     </html>

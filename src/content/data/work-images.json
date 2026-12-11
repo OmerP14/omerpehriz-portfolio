@@ -1,0 +1,332 @@
+{
+  "konyap-website": [
+    {
+      "src": "/images/work/konyap-website/01.webp",
+      "w": 1600,
+      "h": 1000,
+      "mobile": false,
+      "origin": "shots/konyap-s0.png"
+    },
+    {
+      "src": "/images/work/konyap-website/02.webp",
+      "w": 1600,
+      "h": 1000,
+      "mobile": false,
+      "origin": "shots/konyap-s4.png"
+    },
+    {
+      "src": "/images/work/konyap-website/03.webp",
+      "w": 1600,
+      "h": 1000,
+      "mobile": false,
+      "origin": "shots/konyap-s2.png"
+    },
+    {
+      "src": "/images/work/konyap-website/04-m.webp",
+      "w": 780,
+      "h": 1688,
+      "mobile": true,
+      "origin": "shots/konyap-m.png"
+    }
+  ],
+  "profit-ems": [
+    {
+      "src": "/images/work/profit-ems/01.webp",
+      "w": 1600,
+      "h": 1000,
+      "mobile": false,
+      "origin": "shots/profit-ems-s0.png"
+    },
+    {
+      "src": "/images/work/profit-ems/02.webp",
+      "w": 1600,
+      "h": 1000,
+      "mobile": false,
+      "origin": "shots/profit-ems-s1.png"
+    },
+    {
+      "src": "/images/work/profit-ems/03.webp",
+      "w": 1600,
+      "h": 1000,
+      "mobile": false,
+      "origin": "shots/profit-ems-s2.png"
+    },
+    {
+      "src": "/images/work/profit-ems/04.webp",
+      "w": 1600,
+      "h": 1000,
+      "mobile": false,
+      "origin": "shots/profit-ems-s3.png"
+    },
+    {
+      "src": "/images/work/profit-ems/05.webp",
+      "w": 1600,
+      "h": 1000,
+      "mobile": false,
+      "origin": "shots/profit-ems-s4.png"
+    },
+    {
+      "src": "/images/work/profit-ems/06-m.webp",
+      "w": 462,
+      "h": 1000,
+      "mobile": true,
+      "origin": "gh/profitems/docs/screenshots/07-mobile-home.jpg"
+    },
+    {
+      "src": "/images/work/profit-ems/07-m.webp",
+      "w": 462,
+      "h": 1000,
+      "mobile": true,
+      "origin": "gh/profitems/docs/screenshots/08-mobile-3d.jpg"
+    }
+  ],
+  "special-education-saas": [
+    {
+      "src": "/images/work/special-education-saas/01.webp",
+      "w": 1440,
+      "h": 900,
+      "mobile": false,
+      "origin": "gh/special-education-management-system/docs/screenshots/dashboard.png"
+    },
+    {
+      "src": "/images/work/special-education-saas/02.webp",
+      "w": 1440,
+      "h": 900,
+      "mobile": false,
+      "origin": "gh/special-education-management-system/docs/screenshots/calendar.png"
+    },
+    {
+      "src": "/images/work/special-education-saas/03.webp",
+      "w": 1440,
+      "h": 900,
+      "mobile": false,
+      "origin": "gh/special-education-management-system/docs/screenshots/student.png"
+    },
+    {
+      "src": "/images/work/special-education-saas/04.webp",
+      "w": 1440,
+      "h": 900,
+      "mobile": false,
+      "origin": "gh/special-education-management-system/docs/screenshots/finance.png"
+    },
+    {
+      "src": "/images/work/special-education-saas/05.webp",
+      "w": 1440,
+      "h": 900,
+      "mobile": false,
+      "origin": "gh/special-education-management-system/docs/screenshots/teacher-earnings.png"
+    },
+    {
+      "src": "/images/work/special-education-saas/06.webp",
+      "w": 1440,
+      "h": 900,
+      "mobile": false,
+      "origin": "gh/special-education-management-system/docs/screenshots/excel-import.png"
+    }
+  ],
+  "kariyer-radari": [
+    {
+      "src": "/images/work/kariyer-radari/01.webp",
+      "w": 1600,
+      "h": 1111,
+      "mobile": false,
+      "origin": "gh/kariyer-radari/docs/ekran-goruntusu.png"
+    },
+    {
+      "src": "/images/work/kariyer-radari/02.webp",
+      "w": 1600,
+      "h": 1111,
+      "mobile": false,
+      "origin": "gh/kariyer-radari/docs/koyu-tema.png"
+    },
+    {
+      "src": "/images/work/kariyer-radari/03-m.webp",
+      "w": 780,
+      "h": 1688,
+      "mobile": true,
+      "origin": "gh/kariyer-radari/docs/mobil.png"
+    }
+  ],
+  "nova-voice-agent": [
+    {
+      "src": "/images/work/nova-voice-agent/01.webp",
+      "w": 1100,
+      "h": 860,
+      "mobile": false,
+      "origin": "gh/voice-agent/docs/arayuz-sohbet.png"
+    }
+  ],
+  "social-autopilot": [
+    {
+      "src": "/images/work/social-autopilot/01.webp",
+      "w": 1600,
+      "h": 800,
+      "mobile": false,
+      "origin": "gh/social-autopilot/docs/images/hero-tr.jpg"
+    },
+    {
+      "src": "/images/work/social-autopilot/02.webp",
+      "w": 1600,
+      "h": 420,
+      "mobile": false,
+      "origin": "gh/social-autopilot/docs/images/showcase.jpg"
+    },
+    {
+      "src": "/images/work/social-autopilot/03.webp",
+      "w": 1600,
+      "h": 820,
+      "mobile": false,
+      "origin": "gh/social-autopilot/docs/images/flow-tr.jpg"
+    }
+  ],
+  "penguin": [
+    {
+      "src": "/images/work/penguin/01.webp",
+      "w": 720,
+      "h": 240,
+      "mobile": false,
+      "origin": "gh/Penguin/docs/images/animations.gif"
+    },
+    {
+      "src": "/images/work/penguin/02.webp",
+      "w": 862,
+      "h": 672,
+      "mobile": false,
+      "origin": "gh/Penguin/docs/images/tr/cleaner.png"
+    },
+    {
+      "src": "/images/work/penguin/03.webp",
+      "w": 822,
+      "h": 672,
+      "mobile": false,
+      "origin": "gh/Penguin/docs/images/tr/uninstall.png"
+    },
+    {
+      "src": "/images/work/penguin/04.webp",
+      "w": 642,
+      "h": 792,
+      "mobile": false,
+      "origin": "gh/Penguin/docs/images/tr/settings.png"
+    },
+    {
+      "src": "/images/work/penguin/05.webp",
+      "w": 722,
+      "h": 512,
+      "mobile": false,
+      "origin": "gh/Penguin/docs/images/tr/search.png"
+    }
+  ],
+  "sukran-card-game": [
+    {
+      "src": "/images/work/sukran-card-game/01-m.webp",
+      "w": 780,
+      "h": 360,
+      "mobile": true,
+      "origin": "gh/Sukran-MobileGame/screenshots/05_game_table.png"
+    },
+    {
+      "src": "/images/work/sukran-card-game/02-m.webp",
+      "w": 780,
+      "h": 360,
+      "mobile": true,
+      "origin": "gh/Sukran-MobileGame/screenshots/02_lobby.png"
+    },
+    {
+      "src": "/images/work/sukran-card-game/03-m.webp",
+      "w": 780,
+      "h": 360,
+      "mobile": true,
+      "origin": "gh/Sukran-MobileGame/screenshots/08_sukran.png"
+    },
+    {
+      "src": "/images/work/sukran-card-game/04-m.webp",
+      "w": 780,
+      "h": 360,
+      "mobile": true,
+      "origin": "gh/Sukran-MobileGame/screenshots/09_late_game.png"
+    },
+    {
+      "src": "/images/work/sukran-card-game/05-m.webp",
+      "w": 780,
+      "h": 360,
+      "mobile": true,
+      "origin": "gh/Sukran-MobileGame/screenshots/03_rooms.png"
+    }
+  ],
+  "myfitly": [
+    {
+      "src": "/images/work/myfitly/01-m.webp",
+      "w": 400,
+      "h": 860,
+      "mobile": true,
+      "origin": "gh/MyFitly/screenshots/01_dashboard.png"
+    },
+    {
+      "src": "/images/work/myfitly/02-m.webp",
+      "w": 400,
+      "h": 860,
+      "mobile": true,
+      "origin": "gh/MyFitly/screenshots/02_training.png"
+    },
+    {
+      "src": "/images/work/myfitly/03-m.webp",
+      "w": 400,
+      "h": 860,
+      "mobile": true,
+      "origin": "gh/MyFitly/screenshots/04_diet.png"
+    },
+    {
+      "src": "/images/work/myfitly/04-m.webp",
+      "w": 400,
+      "h": 860,
+      "mobile": true,
+      "origin": "gh/MyFitly/screenshots/03_tracking.png"
+    }
+  ],
+  "workify-ai": [
+    {
+      "src": "/images/work/workify-ai/01-m.webp",
+      "w": 780,
+      "h": 1584,
+      "mobile": true,
+      "origin": "gh/workify-ai-mobile/screenshots/dashboard.jpeg"
+    },
+    {
+      "src": "/images/work/workify-ai/02-m.webp",
+      "w": 780,
+      "h": 1584,
+      "mobile": true,
+      "origin": "gh/workify-ai-mobile/screenshots/calender.jpeg"
+    },
+    {
+      "src": "/images/work/workify-ai/03-m.webp",
+      "w": 780,
+      "h": 1588,
+      "mobile": true,
+      "origin": "gh/workify-ai-mobile/screenshots/stats.jpeg"
+    },
+    {
+      "src": "/images/work/workify-ai/04-m.webp",
+      "w": 778,
+      "h": 1600,
+      "mobile": true,
+      "origin": "gh/workify-ai-mobile/screenshots/team-members.jpeg"
+    }
+  ],
+  "flowshot": [
+    {
+      "src": "/images/work/flowshot/01.webp",
+      "w": 1320,
+      "h": 840,
+      "mobile": false,
+      "origin": "gh/flowshot-desktop/docs/screenshots/main-window.png"
+    },
+    {
+      "src": "/images/work/flowshot/02.webp",
+      "w": 1320,
+      "h": 840,
+      "mobile": false,
+      "origin": "gh/flowshot-desktop/docs/screenshots/empty-state.png"
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T13:08:56.598Z",
+  "title": "Design System: Ömer Pehriz",
+  "extensions": {
+    "colorMeta": {
+      "night": {
+        "role": "neutral",
+        "displayName": "Night",
+        "canonical": "#0b0b0c",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#161618",
+          "#232326",
+          "#3a3a3e",
+          "#6e6e73",
+          "#a1a1a6",
+          "#d2d2d7",
+          "#f5f5f7"
+        ]
+      },
+      "night-2": {
+        "role": "neutral",
+        "displayName": "Night Raised",
+        "canonical": "#161618"
+      },
+      "night-3": {
+        "role": "neutral",
+        "displayName": "Night Edge",
+        "canonical": "#232326"
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#f5f5f7"
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#ffffff"
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#1d1d1f"
+      },
+      "mute": {
+        "role": "neutral",
+        "displayName": "Mute",
+        "canonical": "#6e6e73"
+      },
+      "mute-dark": {
+        "role": "neutral",
+        "displayName": "Mute Dark",
+        "canonical": "#a1a1a6"
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "canonical": "#d2d2d7"
+      },
+      "gold": {
+        "role": "primary",
+        "displayName": "Showroom Gold",
+        "canonical": "#c9a45c",
+        "tonalRamp": [
+          "#2b220f",
+          "#4f3e1c",
+          "#8b6b2e",
+          "#b08a45",
+          "#c9a45c",
+          "#dcbf86",
+          "#ecdbb8",
+          "#f8f1e3"
+        ]
+      },
+      "gold-soft": {
+        "role": "primary",
+        "displayName": "Pale Gold",
+        "canonical": "#dcbf86"
+      },
+      "gold-deep": {
+        "role": "primary",
+        "displayName": "Burnished Gold",
+        "canonical": "#8b6b2e"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero, section, tile and card titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All reading text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Buttons, nav, fact labels."
+      },
+      "script": {
+        "displayName": "Signature",
+        "purpose": "The Ömer Pehriz signature only."
+      }
+    },
+    "shadows": [
+      {
+        "name": "browser",
+        "value": "0 40px 80px -30px rgb(0 0 0 / 0.55)",
+        "purpose": "Browser frames."
+      },
+      {
+        "name": "phone",
+        "value": "0 30px 60px -20px rgb(0 0 0 / 0.6)",
+        "purpose": "Phone frames."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "All UI transitions."
+      },
+      {
+        "name": "reveal",
+        "value": "GSAP from y 48, opacity 0, 1.1s expo.out on enter",
+        "purpose": "Section entrance, no-preference only."
+      },
+      {
+        "name": "silk-waves",
+        "value": "WebGL2 fragment shader, time*0.075 drift",
+        "purpose": "Hero background."
+      },
+      {
+        "name": "marquee",
+        "value": "translateX(-50%) 48s linear infinite",
+        "purpose": "Service ticker; off under reduced motion."
+      },
+      {
+        "name": "hero-parallax",
+        "value": "GSAP yPercent 16, scale 1.06 scrubbed",
+        "purpose": "Hero background drifts slower than the page."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Gold Button",
+      "kind": "button",
+      "refersTo": "button-gold",
+      "description": "Primary action on dark.",
+      "html": "<div style=\"background:#0b0b0c;padding:24px\"><button class=\"ds-btn ds-gold\">Ücretsiz teklif alın</button></div>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;min-height:2.875rem;padding:0 1.35rem;border-radius:999px;border:0;font:500 .98rem Inter,Helvetica Neue,Arial,sans-serif;cursor:pointer;transition:background .3s}.ds-gold{background:#c9a45c;color:#0b0b0c}.ds-gold:hover{background:#dcbf86}.ds-btn:focus-visible{outline:2px solid #c9a45c;outline-offset:3px}.ds-btn:active{transform:scale(.98)}"
+    },
+    {
+      "name": "Dark Button",
+      "kind": "button",
+      "refersTo": "button-dark",
+      "description": "Primary action on light.",
+      "html": "<button class=\"ds-btn ds-dark\">Detayları gör</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;min-height:2.875rem;padding:0 1.35rem;border-radius:999px;border:0;font:500 .98rem Inter,Helvetica Neue,Arial,sans-serif;cursor:pointer}.ds-dark{background:#1d1d1f;color:#fff}.ds-dark:hover{background:#000}.ds-btn:focus-visible{outline:2px solid #c9a45c;outline-offset:3px}"
+    },
+    {
+      "name": "Ghost Light Button",
+      "kind": "button",
+      "description": "Secondary action on dark.",
+      "html": "<div style=\"background:#0b0b0c;padding:24px\"><button class=\"ds-btn ds-ghost\">İşleri görün</button></div>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;min-height:2.875rem;padding:0 1.35rem;border-radius:999px;border:0;background:transparent;font:500 .98rem Inter,Helvetica Neue,Arial,sans-serif;cursor:pointer}.ds-ghost{color:#fff;box-shadow:inset 0 0 0 1px rgb(255 255 255/.28)}.ds-ghost:hover{background:rgb(255 255 255/.08)}.ds-btn:focus-visible{outline:2px solid #c9a45c;outline-offset:3px}"
+    },
+    {
+      "name": "Need Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Toggle pill in the quote form.",
+      "html": "<div style=\"background:#161618;padding:24px\"><button class=\"ds-chip\" aria-pressed=\"false\">Kurumsal web sitesi</button> <button class=\"ds-chip\" aria-pressed=\"true\">Mobil uygulama</button></div>",
+      "css": ".ds-chip{min-height:2.75rem;padding:0 1.05rem;border-radius:999px;border:0;background:transparent;color:#e8e8ed;box-shadow:inset 0 0 0 1px rgb(255 255 255/.18);font:400 .95rem Inter,sans-serif;cursor:pointer}.ds-chip:hover{box-shadow:inset 0 0 0 1px rgb(255 255 255/.4)}.ds-chip[aria-pressed=true]{background:#c9a45c;color:#0b0b0c;box-shadow:none}.ds-chip:focus-visible{outline:2px solid #c9a45c;outline-offset:3px}"
+    },
+    {
+      "name": "Field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Dark text input.",
+      "html": "<div style=\"background:#161618;padding:24px\"><label class=\"ds-field\"><span>Adınız</span><input placeholder=\"Ad Soyad\"></label></div>",
+      "css": ".ds-field{display:block;font-family:Inter,sans-serif}.ds-field span{display:block;margin-bottom:.4rem;font-size:.88rem;color:#a1a1a6}.ds-field input{width:100%;box-sizing:border-box;background:#0b0b0c;border:1px solid rgb(255 255 255/.12);border-radius:.85rem;padding:.8rem 1rem;color:#fff;font:inherit}.ds-field input::placeholder{color:#76767c}.ds-field input:focus{outline:none;border-color:#c9a45c;box-shadow:0 0 0 4px rgb(201 164 92/.2)}"
+    },
+    {
+      "name": "Device Duo",
+      "kind": "custom",
+      "description": "Browser frame with an overlapping phone; the signature composition.",
+      "html": "<div class=\"ds-duo\"><div class=\"ds-browser\"><div class=\"ds-bar\"><i></i><i></i><i></i></div><div class=\"ds-screen\"></div></div><div class=\"ds-phone\"><div class=\"ds-pscreen\"></div></div></div>",
+      "css": ".ds-duo{position:relative;width:420px;padding:0 5% 7% 0;background:#0b0b0c}.ds-browser{border-radius:.9rem;overflow:hidden;background:#1c1c1f;box-shadow:0 40px 80px -30px rgb(0 0 0/.55)}.ds-bar{height:28px;display:flex;gap:6px;align-items:center;padding:0 12px}.ds-bar i{width:10px;height:10px;border-radius:50%;background:#ff5f57}.ds-bar i:nth-child(2){background:#febc2e}.ds-bar i:nth-child(3){background:#28c840}.ds-screen{aspect-ratio:16/10;background:linear-gradient(#2a2a30,#111)}.ds-phone{position:absolute;right:0;bottom:0;width:23%;padding:4px;border-radius:1.2rem;background:#0d0d0f;box-shadow:0 30px 60px -20px rgb(0 0 0/.6)}.ds-pscreen{aspect-ratio:9/19.5;border-radius:1rem;background:linear-gradient(#3a3020,#111)}"
+    },
+    {
+      "name": "Signature",
+      "kind": "custom",
+      "description": "Gold script name.",
+      "html": "<div style=\"background:#0b0b0c;padding:24px\"><span class=\"ds-sig\">Ömer Pehriz</span></div>",
+      "css": ".ds-sig{font-family:'Great Vibes',cursive;font-size:2.6rem;color:#c9a45c;line-height:1}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Showroom",
+    "overview": "The site works like a product showroom at night. The surfaces are black and soft white, the type is tight and confident, and real client sites sit on stage in device frames. The work does the selling, and the chrome stays quiet. The site deliberately echoes the studio's own client work (Konyap Mühendislik, Ober Yapı): dark ground, a single gold accent and a handwritten signature.\n\nTwo details define the brand and must survive any change:\n- **The signature.** \"Ömer Pehriz\" is set in Great Vibes gold script, in the header, the about section and the footer.\n- **The device duo.** A browser-framed desktop screenshot with the phone screenshot overlapping its corner, both at their real aspect ratios.\n\nThe site rejects decorative gradients-as-content, glassmorphism cards, neon tech accents, invented stats and templated eyebrow labels.",
+    "keyCharacteristics": [
+      "Alternating black and white/paper bands with generous vertical rhythm.",
+      "Every project is shown through real screenshots in browser and phone frames.",
+      "One accent: gold, used for primary actions, status and links.",
+      "Large tight display headlines; a muted second clause in the hero.",
+      "Pill buttons, large-radius tiles, no hard shadows except under devices."
+    ],
+    "rules": [
+      {
+        "name": "The One Metal Rule",
+        "body": "Gold is the only accent hue. Don't introduce a second accent color.",
+        "section": "colors"
+      },
+      {
+        "name": "The Contrast Gold Rule",
+        "body": "Text gold on light surfaces is always #8b6b2e. #c9a45c is used only on dark surfaces or as a fill.",
+        "section": "colors"
+      },
+      {
+        "name": "The No-Eyebrow Rule",
+        "body": "Status, year and kind sit below the title, never as a kicker above it.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do show every project through real screenshots in browser and phone frames, at true aspect ratios.",
+      "Do keep the gold script signature and the overlapping phone-on-browser composition.",
+      "Do alternate night and white/paper bands.",
+      "Do use #8b6b2e for gold text on light surfaces.",
+      "Do gate entrance motion behind `prefers-reduced-motion: no-preference` (GSAP matchMedia)."
+    ],
+    "donts": [
+      "Don't add a second accent color or gradient text.",
+      "Don't put eyebrow labels above headings.",
+      "Don't show prices, invented testimonials or fabricated counts.",
+      "Don't use Great Vibes for anything but the signature.",
+      "Don't add drop shadows to text cards; shadows belong to devices."
+    ]
+  }
+}

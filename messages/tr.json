@@ -1,234 +1,224 @@
 {
-  "personal": {
-    "title": "Yazılım Mühendisi",
-    "tagline": "Modern web, mobil ve SaaS uygulamaları geliştiriyorum.",
-    "bio1": "Merhaba, ben Ömer — İstanbul Aydın Üniversitesi Yazılım Mühendisliği mezunuyum; tüm eğitimimi İngilizce dil ortamında tamamladım. Lisans süresince sadece ders değil, gerçek ürünler inşa ettim: web uygulamaları, mobil uygulamalar, yapay zekâ destekli araçlar, oyunlar ve IoT sistemleri — her projeyle geliştirme sürecinin tamamına dokunarak.",
-    "bio2": "Deneyimim frontend geliştirme, backend servisleri, veritabanı tasarımı ve API entegrasyonunu kapsıyor. Cabitas'taki stajım boyunca doğrudan canlı sistemler üzerinde çalıştım; veritabanı mimarisine katkı sağladım, uygulama iş akışlarını yönettim ve gerçek bir mühendislik ekibinde yer aldım. Geliştirdiğim her şeye hem yapıcı hem de kalite odaklı bir bakış açısıyla yaklaşıyorum.",
-    "bio3": "Yazılımın yanı sıra işletmelerin dijital varlığını da yönetiyorum: sosyal medya yönetimi, içerik üretimi, marka tasarımı ve kataloglar. Instagram hesaplarını kendi geliştirdiğim yapay zekâ destekli otomasyonla planlayıp, tasarlayıp zamanında paylaşıyorum. İster bir web platformu, ister mobil uygulama, ister eksiksiz bir dijital varlık olsun — bir projeyi başından sonuna kadar tek elden yönetmeyi seviyorum, el değiştirme yok, sahiplik tam.",
-    "availability": "Freelance çalışmaya müsait",
-    "seoDescription": "Modern web uygulamaları, SaaS platformları, mobil geliştirme ve yapay zeka destekli yazılımlar konusunda uzmanlaşmış Yazılım Mühendisi."
+  "meta": {
+    "title": "Ömer Pehriz | Web sitesi ve yazılım, Konya",
+    "description": "Konya'dan Ömer Pehriz: işletmeler için kurumsal web sitesi, içerik paneli, yönetim sistemi, mobil uygulama ve yapay zekâ otomasyonu. Ücretsiz teklif isteyin."
   },
   "nav": {
+    "work": "İşler",
+    "packages": "Hizmetler",
+    "process": "Süreç",
     "about": "Hakkımda",
-    "skills": "Yetenekler",
-    "projects": "Projeler",
-    "services": "Hizmetler",
-    "experience": "Deneyim",
-    "contact": "İletişim",
-    "hireMe": "Proje Başlat"
+    "quote": "Teklif iste",
+    "menu": "Menü",
+    "close": "Kapat",
+    "language": "Dil",
+    "skip": "İçeriğe geç",
+    "home": "Ana sayfa",
+    "projects": "Projeler"
+  },
+  "needs": {
+    "corporate": "Kurumsal web sitesi",
+    "cms": "Site + içerik paneli",
+    "panel": "Yönetim paneli, web uygulaması",
+    "mobile": "Mobil uygulama",
+    "ai": "Yapay zekâ otomasyonu"
+  },
+  "status": {
+    "live": "Yayında",
+    "development": "Geliştiriliyor",
+    "completed": "Tamamlandı"
   },
   "hero": {
-    "viewProjects": "Projeleri Gör",
-    "downloadCV": "CV İndir",
-    "contactMe": "İletişime Geç"
+    "lede": "Konya'dan yazılım mühendisi Ömer Pehriz. İşletmeler için kurumsal web siteleri, yönetim panelleri ve mobil uygulamalar tasarlıyor, kodluyor ve yayına alıyorum.",
+    "cta": "Ücretsiz teklif alın",
+    "seeWork": "İşleri görün",
+    "lines": [
+      "İşinize",
+      "yakışan",
+      "web siteleri."
+    ],
+    "tagline": "Tasarımdan yayına, tek elden.",
+    "ticker": [
+      "Kurumsal web siteleri",
+      "Yönetim panelleri",
+      "Mobil uygulamalar",
+      "Yapay zekâ otomasyonu",
+      "SEO ve hız",
+      "Konya'dan Türkiye'ye"
+    ]
   },
-  "about": {
-    "label": "Hakkımda",
-    "heading": "Fikirleri",
-    "headingHighlight": "dijital gerçeğe dönüştürmek",
-    "cap1Title": "Full Stack Web",
-    "cap1Desc": "React, Next.js & Node.js",
-    "cap2Title": "Mobil Uygulama",
-    "cap2Desc": "React Native, iOS & Android",
-    "cap3Title": "Veritabanı & API",
-    "cap3Desc": "PostgreSQL, Supabase, REST",
-    "cap4Title": "AI Destekli Geliştirme",
-    "cap4Desc": "Modern AI araçlarıyla hızlı ve akıllı build",
-    "valueShip": "Kaliteli ve hızlı teslim",
-    "valueCode": "Her zaman temiz kod",
-    "valueDesign": "Kullanıcı odaklı tasarım"
+  "work": {
+    "title": "Öne çıkan işler.",
+    "intro": "Konya'daki işletmeler için yaptığım, bugün yayında olan siteler ve sistemler. Hepsi kendi kodum; hazır şablon yok.",
+    "client": "Müşteri",
+    "stack": "Altyapı",
+    "details": "Detayları gör",
+    "visit": "Siteyi ziyaret et",
+    "phone": "{title} telefonda",
+    "screen": "{title} ekran görüntüsü",
+    "related": "Aynı altyapıyla {name} sitesi de yayında"
   },
-  "projects": {
-    "label": "Çalışmalarım",
-    "heading": "Gurur duyduğum",
-    "headingHighlight": "işler",
-    "desc": "Yapay zeka, web, mobil, masaüstü ve oyun projelerim; aralarında şu an yayında olan kurumsal siteler de var.",
-    "tabSoftware": "Yazılım Projeleri",
-    "tabDesign": "Tasarım İşleri",
-    "moreProjects": "Daha Fazla Proje",
-    "seeMore": "GitHub'da daha fazla gör",
-    "liveDemo": "Canlı Demo",
-    "code": "Kod",
-    "viewDetails": "Detayları gör",
-    "privateRepository": "Private Repository",
-    "featuredLabel": "Öne Çıkan Proje",
-    "aboutTitle": "Proje Hakkında",
-    "problemTitle": "Problem",
-    "solutionTitle": "Çözüm Yaklaşımı",
-    "featuresTitle": "Öne Çıkan Özellikler",
-    "technologiesLabel": "Teknolojiler",
-    "yearLabel": "Yıl",
-    "linksLabel": "Bağlantılar",
-    "screenshotsTitle": "Ekran Görüntüleri"
+  "software": {
+    "title": "Diğer projeler.",
+    "intro": "Mobil uygulamalar, masaüstü araçlar ve yapay zekâ sistemleri. İşletmenizin özel bir yazılıma ihtiyacı varsa onu da ben yaparım.",
+    "details": "İncele"
   },
-  "skills": {
-    "label": "Yetenekler & Teknolojiler",
-    "heading": "Teknoloji",
-    "headingHighlight": "yığınım",
-    "desc": "Projelerimi geliştirirken kullandığım araç ve teknolojiler."
-  },
-  "services": {
-    "label": "Hizmetler",
-    "heading": "Sizin için",
-    "headingHighlight": "neler yapıyorum",
-    "desc": "Web sitesinden mobil uygulamaya, yönetim panelinden sosyal medya yönetimine kadar uçtan uca hizmetler.",
-    "ctaHeading": "Özel bir şeye mi ihtiyacınız var?",
-    "ctaDesc": "Her proje benzersizdir. İhtiyacınızı konuşalım ve birlikte en iyi çözümü bulalım.",
-    "ctaButton": "Görüşmeye Başlayalım",
+  "packages": {
+    "title": "Ne yapıyorum.",
+    "intro": "Fiyatı, ihtiyacınızı konuştuktan sonra yazılı teklifle netleştiririm. Hangi paketin size uyduğundan emin değilseniz, birlikte karar veririz.",
+    "for": "Kimin için",
+    "includes": "Neler var",
+    "example": "Örnek iş",
+    "cta": "Bu paket için teklif iste",
     "items": [
       {
-        "title": "Kurumsal Web Siteleri",
-        "description": "Next.js ile oluşturulmuş, hızlı, SEO optimizasyonlu ve ziyaretçileri müşteriye dönüştürmek için tasarlanmış premium web siteleri.",
-        "features": [
-          "Next.js / React",
-          "SEO & Core Web Vitals",
-          "CMS Entegrasyonu",
-          "Duyarlı Tasarım"
-        ]
+        "id": "intro",
+        "need": "corporate",
+        "title": "Tanıtım sitesi",
+        "for": "Yeni açılan ya da sitesi olmayan işletmeler.",
+        "includes": [
+          "Size özel tasarım, şablon değil",
+          "Telefonda hızlı açılan sayfalar",
+          "Google'da bulunmak için temel SEO",
+          "WhatsApp, arama ve harita bağlantıları",
+          "İletişim formu"
+        ],
+        "example": "Profit EMS"
       },
       {
-        "title": "Mobil Uygulamalar",
-        "description": "React Native ile oluşturulmuş, iOS ve Android'de gerçek native hissiyat veren çapraz platform mobil uygulamalar — bir kez geliştir, her yerde çalıştır.",
-        "features": [
-          "React Native + Expo",
-          "iOS & Android",
-          "Expo İş Akışı",
-          "Anlık Bildirimler"
-        ]
+        "id": "corporate",
+        "need": "cms",
+        "title": "Kurumsal site + içerik paneli",
+        "for": "İçeriğini kendisi güncellemek isteyen firmalar.",
+        "includes": [
+          "Projeler, ürünler ve galeri sayfaları",
+          "Şifreli yönetim paneli",
+          "Yazı ve fotoğrafı kod bilmeden güncelleme",
+          "Talep formları ve e-posta bildirimi",
+          "Yapısal veri ve site haritası"
+        ],
+        "example": "Konyap Mühendislik, Ober Yapı"
       },
       {
-        "title": "Yönetim Panelleri",
-        "description": "İç ekipleriniz için gerçek zamanlı güncellemeler, grafikler ve rol tabanlı erişim içeren veri yoğun yönetim arayüzleri.",
-        "features": [
-          "Gerçek Zamanlı Veri",
-          "Grafikler & Analitik",
-          "Rol Tabanlı Erişim",
-          "Veri Dışa Aktarma"
-        ]
-      },
-      {
-        "title": "Backend / API Geliştirme",
-        "description": "Node.js üzerine inşa edilmiş, kimlik doğrulama, doğrulama ve dokümantasyonla donatılmış güçlü ve ölçeklenebilir REST API'ler.",
-        "features": [
-          "REST API'ler",
-          "JWT / OAuth",
-          "Rate Limiting",
-          "API Dokümantasyonu"
-        ]
-      },
-      {
-        "title": "Veritabanı Tasarımı",
-        "description": "Performans ve uzun vadeli sürdürülebilirlik için oluşturulmuş verimli ilişkisel veritabanı şemaları, sorgu optimizasyonu ve migrasyonlar.",
-        "features": [
-          "PostgreSQL",
-          "Supabase",
-          "Veri Modelleme",
-          "Sorgu Optimizasyonu"
-        ]
-      },
-      {
-        "title": "UI/UX Kodlama",
-        "description": "Figma tasarımlarının piksel mükemmelliğinde koda dönüştürülmesi; akıcı animasyonlar, erişilebilirlik standartları ve yeniden kullanılabilir bileşen sistemleri.",
-        "features": [
-          "Figma'dan Koda",
-          "Framer Motion",
-          "Erişilebilirlik",
-          "Tasarım Sistemleri"
-        ]
-      },
-      {
-        "title": "Sosyal Medya Yönetimi",
-        "description": "İşletmenizin Instagram hesabını uçtan uca yönetiyorum: içerik planı, marka uyumlu gönderi, hikâye ve Reels tasarımı, zamanlanmış paylaşım. Kendi geliştirdiğim yapay zekâ destekli otomasyonla her şey düzenli ve size onaya gelerek ilerliyor.",
-        "features": [
-          "Aylık İçerik Planı",
-          "Gönderi, Hikâye & Reels",
-          "Telegram'dan Onay",
-          "Zamanlanmış Paylaşım"
-        ]
+        "id": "custom",
+        "need": "panel",
+        "title": "Özel yazılım",
+        "for": "Excel'le yürüyen işini bir sisteme taşımak isteyenler.",
+        "includes": [
+          "Yönetim paneli ve web uygulaması",
+          "iOS ve Android mobil uygulama",
+          "Yapay zekâ ile otomasyon ve asistan",
+          "Rol ve yetki yönetimi",
+          "Raporlar ve Excel aktarımı"
+        ],
+        "example": "Özel Eğitim Yönetim Sistemi"
       }
     ]
   },
-  "experience": {
-    "label": "Deneyim",
-    "heading": "Kariyer",
-    "headingHighlight": "yolculuğum",
-    "desc": "Çalıştığım yerler ve bu süreçte edindiğim deneyimler.",
-    "workTitle": "İş Deneyimi",
-    "educationTitle": "Eğitim",
-    "downloadCV": "Tam CV'yi İndir (PDF)",
-    "current": "Aktif",
-    "work": [
+  "process": {
+    "title": "Nasıl çalışıyorum.",
+    "intro": "İlk görüşmeden yayından sonraki bakıma kadar muhatabınız aynı kişi.",
+    "steps": [
       {
-        "role": "Freelance Full Stack Geliştirici",
-        "company": "Serbest Çalışan",
-        "period": "2024 — Günümüz",
-        "description": "Web, mobil, masaüstü ve oyun projelerini uçtan uca geliştiriyorum. Konyap, Ober Yapı ve Profit EMS için yayında olan web sitelerini geliştirdim; bir özel eğitim merkezinde aktif olarak kullanılan yönetim sistemini ve şirket içi filo/ihale yönetim uygulamasını hazırladım. İşletmelerin sosyal medya hesaplarını da yönetiyorum: içerik planlama, tasarım ve paylaşımı kendi geliştirdiğim yapay zekâ destekli otomasyonla yürütüyorum. Veritabanı tasarımından yayına kadar tüm süreci kendim yürütüyorum."
+        "title": "Görüşme",
+        "body": "İşinizi ve ne istediğinizi dinlerim. Telefonla, görüntülü ya da Konya'daysanız yüz yüze."
       },
       {
-        "role": "Yazılım Mühendisi Stajyeri",
-        "company": "Cabitas, İstanbul",
-        "period": "Tem 2026",
-        "description": "FileMaker tabanlı iş uygulamalarının ve veritabanı sistemlerinin geliştirilmesine ve bakımına devam ettim. FileMaker ile veritabanı tasarımı, veri yapıları ve veri yönetimi üzerinde çalıştım."
+        "title": "Yazılı teklif",
+        "body": "Kapsamı, teslim edilecekleri ve fiyatı yazılı olarak gönderirim."
       },
       {
-        "role": "Yazılım Mühendisi Stajyeri",
-        "company": "Cabitas, İstanbul",
-        "period": "Eyl 2024 — Haz 2025",
-        "description": "Şirketin günlük operasyonlarında kullanılan FileMaker tabanlı iş uygulamalarına yeni özellikler geliştirdim ve bakımlarını yaptım. Bu uygulamaların arkasındaki veritabanı yapıları, veri yönetimi ve uygulama mantığı üzerinde çalıştım; geliştirme ekibiyle birlikte uygulama, test ve bakım süreçlerinde yer aldım."
-      }
-    ],
-    "education": [
-      {
-        "degree": "Lisans — Yazılım Mühendisliği (İngilizce)",
-        "institution": "İstanbul Aydın Üniversitesi",
-        "period": "Eyl 2022 — Haz 2026",
-        "description": "Tüm eğitimimi İngilizce dil ortamında tamamladım. Lisans süresince web uygulamaları, mobil uygulamalar, yapay zekâ destekli araçlar, oyunlar ve IoT sistemleri geliştirdim. Salt teoriden çok gerçek, teslim edilmiş işlere dayanan uygulamalı bir mühendislik anlayışıyla mezun oldum."
+        "title": "Tasarım",
+        "body": "Sayfaların görünümünü önce size gösteririm. Onaylamadan koda geçmem."
       },
       {
-        "degree": "İngilizce Hazırlık Programı",
-        "institution": "İstanbul Aydın Üniversitesi",
-        "period": "Eyl 2021 — Haz 2022",
-        "description": "İngilizce eğitim verilen lisans programına hazırlık için bir yıllık İngilizce hazırlık programını tamamladım."
+        "title": "Geliştirme",
+        "body": "Kodu ben yazarım. İlerlemeyi çalışan bir önizleme adresinden takip edersiniz."
+      },
+      {
+        "title": "Yayın",
+        "body": "Siteyi alan adınıza bağlar, hız ve SEO kontrollerini yapıp yayına alırım."
+      },
+      {
+        "title": "Bakım",
+        "body": "Yayından sonra da muhatabınız benim. Güncelleme için aynı kişiye yazarsınız."
       }
     ]
   },
-  "contact": {
-    "label": "İletişim",
-    "heading": "Birlikte",
-    "headingHighlight": "çalışalım",
-    "desc": "Aklınızda bir proje mi var ya da bir fırsatı görüşmek mi istiyorsunuz? Sizden haber almak isterim.",
-    "emailLabel": "E-posta",
-    "locationLabel": "Konum",
-    "responseTimeLabel": "Yanıt Süresi",
-    "responseTimeValue": "24 saat içinde",
-    "findMeOn": "Beni bul",
-    "availableTitle": "Şu An Müsait",
-    "availableDesc": "Freelance projeler ve tam zamanlı roller için açığım.",
-    "form": {
-      "name": "İsim",
-      "email": "E-posta",
-      "subject": "Konu",
-      "message": "Mesaj",
-      "namePlaceholder": "Ad Soyad",
-      "emailPlaceholder": "ornek@email.com",
-      "subjectPlaceholder": "Proje talebi / İş birliği / Soru",
-      "messagePlaceholder": "Projeniz hakkında bilgi verin — ne geliştiriyorsunuz, zaman çizelgesi ve bütçe varsa...",
-      "send": "Mesaj Gönder",
-      "sending": "Gönderiliyor…",
-      "successMsg": "Mesajınız iletildi! 24 saat içinde dönüş yapacağım.",
-      "errorMsg": "Bir sorun oluştu. Lütfen doğrudan omerpehriz4@gmail.com adresine e-posta gönderin.",
-      "nameError": "İsim en az 2 karakter olmalıdır",
-      "emailError": "Lütfen geçerli bir e-posta adresi girin",
-      "subjectError": "Konu en az 5 karakter olmalıdır",
-      "messageError": "Mesaj en az 20 karakter olmalıdır"
-    }
+  "about": {
+    "title": "Tek kişilik stüdyo.",
+    "p1": "Ben Ömer Pehriz. İstanbul Aydın Üniversitesi Yazılım Mühendisliği mezunuyum ve Konya'da yaşıyorum. Cabitas'taki stajımda canlı sistemler ve veritabanı mimarisi üzerinde çalıştım; bugün işletmeler için web siteleri, paneller ve uygulamalar geliştiriyorum.",
+    "p2": "Bir işi baştan sona tek elden yürütmeyi seviyorum: ilk görüşmeyi yapan, tasarlayan, kodu yazan ve yayından sonra telefonu açan aynı kişi.",
+    "portrait": "Ömer Pehriz",
+    "facts": {
+      "location": "Konum",
+      "locationValue": "Konya, Türkiye",
+      "education": "Eğitim",
+      "educationValue": "Yazılım Mühendisliği, İstanbul Aydın Üniversitesi",
+      "languages": "Diller",
+      "languagesValue": "Türkçe, İngilizce",
+      "stack": "Çalıştığım araçlar",
+      "stackValue": "Next.js, React, React Native, Supabase, PostgreSQL, Python"
+    },
+    "cv": "Özgeçmiş (PDF)"
+  },
+  "quote": {
+    "title": "Projenizi konuşalım.",
+    "intro": "Ne yapmak istediğinizi birkaç cümleyle yazın. Kapsamı konuşmak için size dönerim.",
+    "name": "Adınız",
+    "namePlaceholder": "Ad Soyad",
+    "business": "İşletmeniz",
+    "businessPlaceholder": "Firma ya da işletme adı",
+    "email": "E-posta",
+    "emailPlaceholder": "ornek@isletme.com",
+    "phone": "Telefon",
+    "phoneOptional": "isteğe bağlı",
+    "phonePlaceholder": "05xx xxx xx xx",
+    "needs": "Neye ihtiyacınız var?",
+    "message": "Kısaca anlatın",
+    "messagePlaceholder": "Ne yapıyorsunuz, sitede neler olsun, bir tarih var mı?",
+    "send": "Teklif iste",
+    "sending": "Gönderiliyor…",
+    "successTitle": "Talebiniz bana ulaştı",
+    "success": "24 saat içinde dönüş yaparım.",
+    "fallbackTitle": "E-posta uygulamanız açılıyor",
+    "fallback": "Mesajınızı e-posta uygulamanızda hazırladım; göndermeniz yeterli. Açılmazsa {email} adresine yazabilirsiniz.",
+    "error": "Gönderilemedi. Lütfen {email} adresine doğrudan yazın.",
+    "errorName": "Adınızı yazın.",
+    "errorEmail": "Geçerli bir e-posta adresi yazın.",
+    "errorMessage": "Biraz daha ayrıntı yazın (en az 10 karakter).",
+    "direct": "Doğrudan yazmak isterseniz",
+    "mailSubject": "Teklif talebi: {business}"
   },
   "footer": {
-    "tagline": "Yazılım Mühendisi — modern web, mobil ve SaaS uygulamaları geliştiriyorum.",
-    "navigation": "Navigasyon",
-    "getInTouch": "İletişime Geç",
-    "available": "Freelance çalışmaya müsait",
+    "tagline": "Konya'dan işletmelere web sitesi ve yazılım.",
     "rights": "Tüm hakları saklıdır.",
-    "backToTop": "Yukarı Çık"
+    "coded": "Konya'da kodlandı"
+  },
+  "leaf": {
+    "back": "Tüm işler",
+    "problem": "Sorun",
+    "solution": "Ne yaptım",
+    "features": "Neler var",
+    "stack": "Altyapı",
+    "year": "Yıl",
+    "client": "Müşteri",
+    "kind": "İş",
+    "status": "Durum",
+    "visit": "Canlı siteyi aç",
+    "source": "Kaynak kodu",
+    "download": "İndir",
+    "gallery": "Görseller",
+    "image": "{title}, görsel {n}",
+    "next": "Sonraki proje",
+    "ctaTitle": "Benzer bir iş mi istiyorsunuz?",
+    "ctaBody": "Ne yapmak istediğinizi anlatın, kapsamı ve fiyatı yazılı olarak göndereyim.",
+    "cta": "Teklif iste",
+    "related": "Aynı altyapıyla {name} sitesi de yayında"
+  },
+  "notFound": {
+    "title": "Bu sayfa bulunamadı",
+    "body": "Aradığınız sayfa yok ya da taşındı.",
+    "home": "Ana sayfaya dön"
   }
 }

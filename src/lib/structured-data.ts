@@ -1,32 +1,22 @@
-export function personSchema() {
-  return {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    name: "Ömer Pehriz",
-    url: "https://omerpehriz.dev",
-    email: "omerpehriz4@gmail.com",
-    jobTitle: "Software Engineer",
-    knowsAbout: [
-      "React",
-      "Next.js",
-      "TypeScript",
-      "Node.js",
-      "React Native",
-      "Supabase",
-    ],
-    sameAs: [
-      "https://github.com/OmerP14",
-      "https://www.linkedin.com/in/omerpehriz/",
-    ],
-  };
-}
+import { SITE_URL } from "./site";
+import { personalInfo } from "@/content/personal";
 
-export function websiteSchema() {
+export function businessSchema(description: string) {
   return {
     "@context": "https://schema.org",
-    "@type": "WebSite",
-    name: "Ömer Pehriz | Software Engineer",
-    url: "https://omerpehriz.dev",
-    author: { "@type": "Person", name: "Ömer Pehriz" },
+    "@type": "ProfessionalService",
+    name: "Ömer Pehriz",
+    url: SITE_URL,
+    email: personalInfo.email,
+    description,
+    image: `${SITE_URL}/og.png`,
+    areaServed: "TR",
+    address: { "@type": "PostalAddress", addressLocality: "Konya", addressCountry: "TR" },
+    founder: {
+      "@type": "Person",
+      name: "Ömer Pehriz",
+      jobTitle: "Software Engineer",
+      sameAs: [personalInfo.social.github, personalInfo.social.linkedin, personalInfo.social.instagram],
+    },
   };
 }
